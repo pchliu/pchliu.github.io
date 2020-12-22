@@ -23,16 +23,21 @@ email: chenghao.liu@mail.mcgill.ca
 description: >- # this means to ignore newlines until "baseurl:"
   Chenghao is a student of both chemistry and computer science - a Ph.D. student at McGill University supervised by Prof. Dmitrii Perepichka, and an intern at Mila with Prof. Yoshua Bengio and Prof. William Hamilton. Chenghao focuses on the design and understanding of organic materials with strong electronic interactions.
 
-url: pchliu.github.io "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://pchliu.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: ""
 github_username:  pchliu
+author: Chenghao Liu
 
 # Build settings
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
 
 google_analytics: G-LK47GHN1G9
 
+# header-pages:
+#  - about.markdown
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
