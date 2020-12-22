@@ -18,23 +18,19 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Your awesome title
-email: your-email@example.com
+title: Chenghao Liu
+email: chenghao.liu@mail.mcgill.ca
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+  Chenghao is a student of both chemistry and computer science - a Ph.D. student at McGill University supervised by Prof. Dmitrii Perepichka, and an intern at Mila with Prof. Yoshua Bengio and Prof. William Hamilton. Chenghao focuses on the design and understanding of organic materials with strong electronic interactions.
+
+url: pchliu.github.io "" # the base hostname & protocol for your site, e.g. http://example.com
+github_username:  pchliu
 
 # Build settings
-theme: jekyll-theme-minimal
+theme: minima
 plugins:
   - jekyll-feed
 
-title: Chenghao Liu
 google_analytics: G-LK47GHN1G9
 
 # Exclude from processing.
