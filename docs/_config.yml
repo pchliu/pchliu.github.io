@@ -36,7 +36,7 @@ plugins:
 
 google_analytics: G-LK47GHN1G9
 
-# header-pages:
+# header_pages:
 #  - about.markdown
 # Exclude from processing.
 # The following items will not be processed, by default.
