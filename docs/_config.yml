@@ -20,6 +20,7 @@
 
 title: Chenghao Liu
 email: chenghao.liu@mail.mcgill.ca
+tagline: 
 description: >- # this means to ignore newlines until "baseurl:"
   Chenghao is a student of both chemistry and computer science - a Ph.D. student at McGill University supervised by Prof. Dmitrii Perepichka, and an intern at Mila with Prof. Yoshua Bengio and Prof. William Hamilton. Chenghao focuses on the design and understanding of organic materials with strong electronic interactions.
 
@@ -35,7 +36,7 @@ plugins:
   - jekyll-seo-tag
 
 google_analytics: G-LK47GHN1G9
-
+google_site_verification: Zu5aGdXg16An0rOQDnZN4vyDH9dsgd_BxVZn0m4I7QM
 # header_pages:
 #  - about.markdown
 # Exclude from processing.
