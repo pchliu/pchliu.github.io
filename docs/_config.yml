@@ -21,6 +21,10 @@
 title: Chenghao Liu
 email: chenghao.liu@mail.mcgill.ca
 
+tagline: Ph.D. student at McGill & Mila
+description: >- # this means to ignore newlines until "baseurl:"
+  Chenghao is a student of both chemistry and computer science - a Ph.D. student at McGill University supervised by Prof. Dmitrii Perepichka, and an intern at Mila with Prof. Yoshua Bengio and Prof. William Hamilton. Chenghao focuses on the design and understanding of organic materials with strong electronic interactions.
+
 url: "https://pchliu.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 baseurl: ""
 github_username:  pchliu
@@ -56,6 +60,3 @@ google_site_verification: Zu5aGdXg16An0rOQDnZN4vyDH9dsgd_BxVZn0m4I7QM
 #   - vendor/gems/
 #   - vendor/ruby/
 
-# tagline: Ph.D. student at McGill & Mila
-# description: >- # this means to ignore newlines until "baseurl:"
-#  Chenghao is a student of both chemistry and computer science - a Ph.D. student at McGill University supervised by Prof. Dmitrii Perepichka, and an intern at Mila with Prof. Yoshua Bengio and Prof. William Hamilton. Chenghao focuses on the design and understanding of organic materials with strong electronic interactions.
