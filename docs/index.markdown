@@ -14,6 +14,15 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 <br>  
 
 # Publications 
+## 2021
+<a href="https://www.nature.com/articles/s41467-021-21401-2">
+    <img src="/images/8.jpg" alt="MOF homojunction" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black"> Phase-enabled metal-organic framework homojunction for highly selective CO<sub>2</sub> photoreduction</span>](https://arxiv.org/abs/2011.13042)** \
+Yannan Liu, Chuanshuang Chen, Jesus Valdez, Debora Motta Meira, Wanting He, Yong Wang, Catalin Harnagea, Qiongqiong Lu, Tugrul Guner, Hao Wang, **Cheng-Hao Liu**, Qingzhe Zhang, Shengyun Huang, Aycan Yurtsever, Mohamed Chaker, and Dongling Ma, _Nat. Commun._, **2020**, _12_, 1231. 
+<div style="margin-bottom: 35px"></div>
+
+
 ## 2020
 
 
