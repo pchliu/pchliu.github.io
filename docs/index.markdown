@@ -6,7 +6,8 @@ permalink: /
 <div style="display: flex; flex-wrap: wrap;">
     <div style="flex: 35%; text-align: center;">
         <span style="display: inline-block; height: 100%; vertical-align: middle;"></span>
-        <img src="/images/Chenghao_Liu.jpg" alt="Chenghao Liu" style="min-width: 125px; max-width: 400px; margin-left: auto; margin-right: auto; width: 60%!important; height: auto; vertical-align: middle;"/>
+        <img src="/images/Chenghao_Liu.jpg" alt="Chenghao Liu" style="min-width: 125px; max-width: 400px; margin-left: auto; margin-right: auto; width: 60%; height: auto; vertical-align: middle;"/>
+        <br>
     </div>
     <div style="flex: 65%;">
         I am a student of chemistry and computer science. I am in the second year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmitrii (Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/home-accueil.html">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany and the Netherlands. 
