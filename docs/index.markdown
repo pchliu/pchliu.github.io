@@ -10,7 +10,7 @@ permalink: /
         <br>
     </div>
     <div style="flex: 65%;">
-        I am a student of chemistry and computer science. I am in the second year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmitrii (Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/home-accueil.html">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany and the Netherlands. 
+        I am a student of chemistry and computer science. I am in the second year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmitrii (Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany and the Netherlands. 
     </div> 
 </div>
 <br>
@@ -28,7 +28,7 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 <a href="https://www.nature.com/articles/s41467-021-21401-2">
     <img src="/images/8.jpg" alt="MOF homojunction" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black"> Phase-enabled metal-organic framework homojunction for highly selective CO<sub>2</sub> photoreduction</span>](https://arxiv.org/abs/2011.13042)** \
+- **[<span style="color:black"> Phase-enabled metal-organic framework homojunction for highly selective CO<sub>2</sub> photoreduction</span>](https://www.nature.com/articles/s41467-021-21401-2)** \
 Yannan Liu, Chuanshuang Chen, Jesus Valdez, Debora Motta Meira, Wanting He, Yong Wang, Catalin Harnagea, Qiongqiong Lu, Tugrul Guner, Hao Wang, **Cheng-Hao Liu**, Qingzhe Zhang, Shengyun Huang, Aycan Yurtsever, Mohamed Chaker, and Dongling Ma, _Nat. Commun._, **2020**, _12_, 1231. 
 <div style="margin-bottom: 35px"></div>
 
