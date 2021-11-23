@@ -10,11 +10,11 @@ permalink: /
         <br>
     </div>
     <div style="flex: 65%;">
-        I am a student of chemistry and computer science. I am in the second year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmitrii (Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany and the Netherlands. 
+        I am a student of chemistry and computer science. I am in the third year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmitrii (Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
     </div> 
 </div>
 <br>
-My current focus is on organic materials with strong electronic interactions: the design of molecular structures which form supramolecular assemblies that create uncharted physical properties, and the understanding thereof. In particular, I am interested in:
+My current focus is on organic materials with strong electronic interactions: how does uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. In particular, I am interested in:
 
 * Supramolecular and framework materials
 * Representation and reinforcement learning
