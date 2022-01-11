@@ -24,12 +24,27 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 <br>  
 
 # Publications 
+## 2022
+<a href="https://doi.org/10.1021/acsnano.1c10122">
+    <img src="/images/10.jpg" alt="Heterostructure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black"> Bidirectional Phase Transformation of Supramolecular Networks Using Two Molecular Signals</span>](https://doi.org/10.1021/acsnano.1c10122)** \
+Daling Cui, **Cheng-Hao Liu**, Federico Rosei, and Dmitrii F. Perepichka, _ACS Nano_, **2022**, in press.
+<div style="margin-bottom: 35px"></div>
+
 ## 2021
+<a href="https://doi.org/10.1007/s40242-021-1324-y">
+    <img src="/images/9.png" alt="Glaser Coupling" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black"> Glaser Coupling of Substituted Anthracene Diynes on a Non-metallic Surface at the Vapor-Solid Interface</span>](https://doi.org/10.1007/s40242-021-1324-y)** \
+Yuan Fang, Zahra Heydari, **Cheng-Hao Liu**, Nianyue Zhang, Louis A. Cuccia, Oleksandr Ivasenko, and Dmitrii F. Perepichka, _Chem. Res. Chin. Univ._, **2021**, _37_, 1143. _Invited contribution for special issue ‘Women in Chemistry’_
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://www.nature.com/articles/s41467-021-21401-2">
     <img src="/images/8.jpg" alt="MOF homojunction" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> Phase-enabled metal-organic framework homojunction for highly selective CO<sub>2</sub> photoreduction</span>](https://www.nature.com/articles/s41467-021-21401-2)** \
-Yannan Liu, Chuanshuang Chen, Jesus Valdez, Debora Motta Meira, Wanting He, Yong Wang, Catalin Harnagea, Qiongqiong Lu, Tugrul Guner, Hao Wang, **Cheng-Hao Liu**, Qingzhe Zhang, Shengyun Huang, Aycan Yurtsever, Mohamed Chaker, and Dongling Ma, _Nat. Commun._, **2020**, _12_, 1231. 
+Yannan Liu, Chuanshuang Chen, Jesus Valdez, Debora Motta Meira, Wanting He, Yong Wang, Catalin Harnagea, Qiongqiong Lu, Tugrul Guner, Hao Wang, **Cheng-Hao Liu**, Qingzhe Zhang, Shengyun Huang, Aycan Yurtsever, Mohamed Chaker, and Dongling Ma, _Nat. Commun._, **2021**, _12_, 1231. 
 <div style="margin-bottom: 35px"></div>
 
 
