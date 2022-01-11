@@ -26,7 +26,7 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 # Publications 
 ## 2022
 <a href="https://doi.org/10.1021/acsnano.1c10122">
-    <img src="/images/10.jpg" alt="Heterostructure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/10.png" alt="Heterostructure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> Bidirectional Phase Transformation of Supramolecular Networks Using Two Molecular Signals</span>](https://doi.org/10.1021/acsnano.1c10122)** \
 Daling Cui, **Cheng-Hao Liu**, Federico Rosei, and Dmitrii F. Perepichka, _ACS Nano_, **2022**, in press.
