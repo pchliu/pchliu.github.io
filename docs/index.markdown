@@ -25,10 +25,10 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2022
-<a href="https://doi.org/10.1021/acsnano.1c10122">
+<a href="https://">
     <img src="/images/14.png" alt="HOF Band Structure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black"> Vanishing Electronic Band-gap in Two-dimensional Hydrogen-Bonded Organic Frameworks</span>](https://doi.org/10.1021/acsnano.1c10122)** \
+- **[<span style="color:black"> Vanishing Electronic Band-gap in Two-dimensional Hydrogen-Bonded Organic Frameworks</span>](https://)** \
 **Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, accepted. Supplemental Cover.
 <div style="margin-bottom: 35px"></div>
 
