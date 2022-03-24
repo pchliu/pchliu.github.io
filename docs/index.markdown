@@ -26,10 +26,40 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 # Publications 
 ## 2022
 <a href="https://doi.org/10.1021/acsnano.1c10122">
+    <img src="/images/14.png" alt="HOF Band Structure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black"> Vanishing Electronic Band-gap in Two-dimensional Hydrogen-Bonded Organic Frameworks</span>](https://doi.org/10.1021/acsnano.1c10122)** \
+**Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, accepted. Supplemental Cover.
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://">
+    <img src="/images/13.png" alt="2D PTM Polymer" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black"> A 2D Perchlorinated sp<sup>2</sup>-Carbon Framework</span>](https://)** \
+**Cheng-Hao Liu**, Yoko Sakai-Otsuka, Paul Richardson, Muhammad Rizwan Niazi, Ehsan Hamzehpoor, Thaksen Jadhav, Akaela Michels-Gualteri, Yuan Fang, Muralee Murugesu, Dmytro F. Perepichka, _Cell Rep. Phys. Sci._, **2022**, accepted.
+<div style="margin-bottom: 35px"></div>
+
+<!-- 
+<a href="https://">
+    <img src="/images/12.png" alt="RetroGNN JCIM" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black"> RetroGNN: Fast Estimation of Synthesizability for Virtual Screening and De Novo Design by Learning From Slow Retrosynthesis Software</span>](https://)** \
+**Cheng-Hao Liu**, Maksym Korablyov, Stanisław Jastrzębski, Paweł Włodarczyk-Pruszyński, Yoshua Bengio, and Marwin Segler. _J. Chem. Inf. Model._, **2022**, accepted. See 2020 NeurIPS workshop paper for the first version. 
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://">
+    <img src="/images/11.png" alt="GFlowNet Evaluation" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black"> Evaluating Generalization in GFlowNets for Molecule Design</span>](https://)** \
+Andrei Cristian Nica, Moksh Jain, Emmanuel Bengio, **Cheng-Hao Liu**, Maksym Korablyov, Michael M. Bronstein, Yoshua Bengio, _ICLR MLDD Workshop_, **2022**.
+<div style="margin-bottom: 35px"></div>
+--> 
+
+<a href="https://doi.org/10.1021/acsnano.1c10122">
     <img src="/images/10.png" alt="Heterostructure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> Bidirectional Phase Transformation of Supramolecular Networks Using Two Molecular Signals</span>](https://doi.org/10.1021/acsnano.1c10122)** \
-Daling Cui, **Cheng-Hao Liu**, Federico Rosei, and Dmitrii F. Perepichka, _ACS Nano_, **2022**, in press.
+Daling Cui, **Cheng-Hao Liu**, Federico Rosei, and Dmitrii F. Perepichka, _ACS Nano_, **2022**, _16_, 1560-1566.
 <div style="margin-bottom: 35px"></div>
 
 ## 2021
@@ -55,7 +85,7 @@ Yannan Liu, Chuanshuang Chen, Jesus Valdez, Debora Motta Meira, Wanting He, Yong
     <img src="/images/7.jpg" alt="RetroGNN" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> RetroGNN: Approximating Retrosynthesis by Graph Neural Networks for De Novo Drug Design</span>](https://arxiv.org/abs/2011.13042)** \
-**Cheng-Hao Liu**, Maksym Korablyov, Stanisław Jastrzębski, Paweł Włodarczyk-Pruszyński, Yoshua Bengio, and Marwin Segler. _NeurIPS Machine Learning for Molecules Workshop_, **2020**. 
+**Cheng-Hao Liu**, Maksym Korablyov, Stanisław Jastrzębski, Paweł Włodarczyk-Pruszyński, Yoshua Bengio, and Marwin Segler. _NeurIPS Machine Learning for Molecules Workshop_, **2020**. See 2022 JCIM paper for the latest version. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.202009867">
