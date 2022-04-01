@@ -25,11 +25,11 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2022
-<a href="https://">
+<a href="https://doi.org/10.1021/acs.chemmater.2c00294">
     <img src="/images/14.png" alt="HOF Band Structure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black"> Vanishing Electronic Band-gap in Two-dimensional Hydrogen-Bonded Organic Frameworks</span>](https://)** \
-**Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, accepted. Supplemental Cover.
+- **[<span style="color:black"> Vanishing Electronic Band-gap in Two-dimensional Hydrogen-Bonded Organic Frameworks</span>](https://doi.org/10.1021/acs.chemmater.2c00294)** \
+**Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, in press. Supplemental Cover.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://">
@@ -39,7 +39,6 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 **Cheng-Hao Liu**, Yoko Sakai-Otsuka, Paul Richardson, Muhammad Rizwan Niazi, Ehsan Hamzehpoor, Thaksen Jadhav, Akaela Michels-Gualteri, Yuan Fang, Muralee Murugesu, Dmytro F. Perepichka, _Cell Rep. Phys. Sci._, **2022**, accepted.
 <div style="margin-bottom: 35px"></div>
 
-<!-- 
 <a href="https://">
     <img src="/images/12.png" alt="RetroGNN JCIM" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
@@ -47,6 +46,7 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 **Cheng-Hao Liu**, Maksym Korablyov, Stanisław Jastrzębski, Paweł Włodarczyk-Pruszyński, Yoshua Bengio, and Marwin Segler. _J. Chem. Inf. Model._, **2022**, accepted. See 2020 NeurIPS workshop paper for the first version. 
 <div style="margin-bottom: 35px"></div>
 
+<!-- 
 <a href="https://">
     <img src="/images/11.png" alt="GFlowNet Evaluation" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
