@@ -32,28 +32,26 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 **Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, in press. Supplemental Cover.
 <div style="margin-bottom: 35px"></div>
 
-<a href="https://">
+<a href="https://doi.org/10.1016/j.xcrp.2022.100858">
     <img src="/images/13.png" alt="2D PTM Polymer" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black"> A 2D Perchlorinated sp<sup>2</sup>-Carbon Framework</span>](https://)** \
-**Cheng-Hao Liu**, Yoko Sakai-Otsuka, Paul Richardson, Muhammad Rizwan Niazi, Ehsan Hamzehpoor, Thaksen Jadhav, Akaela Michels-Gualteri, Yuan Fang, Muralee Murugesu, Dmytro F. Perepichka, _Cell Rep. Phys. Sci._, **2022**, accepted.
+- **[<span style="color:black"> A 2D Perchlorinated sp<sup>2</sup>-Carbon Framework</span>](https://doi.org/10.1016/j.xcrp.2022.100858)** \
+**Cheng-Hao Liu**, Yoko Sakai-Otsuka, Paul Richardson, Muhammad Rizwan Niazi, Ehsan Hamzehpoor, Thaksen Jadhav, Akaela Michels-Gualteri, Yuan Fang, Muralee Murugesu, Dmytro F. Perepichka, _Cell Rep. Phys. Sci._, **2022**, in press.
 <div style="margin-bottom: 35px"></div>
 
-<a href="https://">
+<a href="https://openreview.net/forum?id=JFSaHKNZ35b">
     <img src="/images/12.png" alt="RetroGNN JCIM" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black"> RetroGNN: Fast Estimation of Synthesizability for Virtual Screening and De Novo Design by Learning From Slow Retrosynthesis Software</span>](https://)** \
+- **[<span style="color:black"> RetroGNN: Fast Estimation of Synthesizability for Virtual Screening and De Novo Design by Learning From Slow Retrosynthesis Software</span>](https://openreview.net/forum?id=JFSaHKNZ35b)** \
 **Cheng-Hao Liu**, Maksym Korablyov, Stanisław Jastrzębski, Paweł Włodarczyk-Pruszyński, Yoshua Bengio, and Marwin Segler. _J. Chem. Inf. Model._, **2022**, accepted. See 2020 NeurIPS workshop paper for the first version. 
 <div style="margin-bottom: 35px"></div>
 
-<!-- 
 <a href="https://">
     <img src="/images/11.png" alt="GFlowNet Evaluation" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> Evaluating Generalization in GFlowNets for Molecule Design</span>](https://)** \
 Andrei Cristian Nica, Moksh Jain, Emmanuel Bengio, **Cheng-Hao Liu**, Maksym Korablyov, Michael M. Bronstein, Yoshua Bengio, _ICLR MLDD Workshop_, **2022**.
 <div style="margin-bottom: 35px"></div>
---> 
 
 <a href="https://doi.org/10.1021/acsnano.1c10122">
     <img src="/images/10.png" alt="Heterostructure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
