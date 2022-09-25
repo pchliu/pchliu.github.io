@@ -25,25 +25,32 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2022
+<a href="https://doi.org/">
+    <img src="/images/15.png" alt="COF Phosphrescence" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Efficient Room-Temperature Phosphorescence of Covalent Organic Frameworks through Covalent Halogen Doping </span>](https://doi.org/)** \
+Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmytro F. Perepichka, _Nat. Chem._, **2022**, Accepted
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://doi.org/10.1021/acs.chemmater.2c00294">
     <img src="/images/14.png" alt="HOF Band Structure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> Vanishing Electronic Band-gap in Two-dimensional Hydrogen-Bonded Organic Frameworks</span>](https://doi.org/10.1021/acs.chemmater.2c00294)** \
-**Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, in press. Supplemental Cover.
+**Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, _34_, 3461-3467. Supplemental Cover.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1016/j.xcrp.2022.100858">
     <img src="/images/13.png" alt="2D PTM Polymer" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> A 2D Perchlorinated sp<sup>2</sup>-Carbon Framework</span>](https://doi.org/10.1016/j.xcrp.2022.100858)** \
-**Cheng-Hao Liu**, Yoko Sakai-Otsuka, Paul Richardson, Muhammad Rizwan Niazi, Ehsan Hamzehpoor, Thaksen Jadhav, Akaela Michels-Gualteri, Yuan Fang, Muralee Murugesu, Dmytro F. Perepichka, _Cell Rep. Phys. Sci._, **2022**, in press.
+**Cheng-Hao Liu**, Yoko Sakai-Otsuka, Paul Richardson, Muhammad Rizwan Niazi, Ehsan Hamzehpoor, Thaksen Jadhav, Akaela Michels-Gualteri, Yuan Fang, Muralee Murugesu, Dmytro F. Perepichka, _Cell Rep. Phys. Sci._, **2022**, _3_, 100858.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/acs.jcim.1c01476">
     <img src="/images/12.png" alt="RetroGNN JCIM" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> RetroGNN: Fast Estimation of Synthesizability for Virtual Screening and De Novo Design by Learning From Slow Retrosynthesis Software</span>](https://doi.org/10.1021/acs.jcim.1c01476)** \
-**Cheng-Hao Liu**, Maksym Korablyov, Stanisław Jastrzębski, Paweł Włodarczyk-Pruszyński, Yoshua Bengio, and Marwin Segler. _J. Chem. Inf. Model._, **2022**, accepted. See 2020 NeurIPS workshop paper for the first version. 
+**Cheng-Hao Liu**, Maksym Korablyov, Stanisław Jastrzębski, Paweł Włodarczyk-Pruszyński, Yoshua Bengio, and Marwin Segler. _J. Chem. Inf. Model._, **2022**, _62_, 2293–2300. See 2020 NeurIPS workshop paper for the first version. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://openreview.net/forum?id=JFSaHKNZ35b">
