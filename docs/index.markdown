@@ -25,11 +25,11 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2022
-<a href="https://doi.org/">
+<a href="https://www.nature.com/articles/s41557-022-01070-4">
     <img src="/images/15.png" alt="COF Phosphrescence" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black">Efficient Room-Temperature Phosphorescence of Covalent Organic Frameworks through Covalent Halogen Doping </span>](https://doi.org/)** \
-Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmytro F. Perepichka, _Nat. Chem._, **2022**, Accepted
+- **[<span style="color:black">Efficient Room-Temperature Phosphorescence of Covalent Organic Frameworks through Covalent Halogen Doping </span>](https://www.nature.com/articles/s41557-022-01070-4)** \
+Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmytro F. Perepichka, _Nat. Chem._, **2022**, in press.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/acs.chemmater.2c00294">
