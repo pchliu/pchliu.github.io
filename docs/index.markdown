@@ -37,7 +37,7 @@ Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Gar
     <img src="/images/16.jpg" alt="Silver MOF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Silver Nanoparticle Enhanced Metal-organic Matrix with Interface-engineering for Efficient Photocatalytic Hydrogen Evolution</span>](https://www.nature.com/articles/s41467-023-35981-8)** \
-Yannan Liu†, **Cheng-Hao Liu†**, Tushar Debnath, Yong Wang, Darius Pohl, Lucas V. Besteiro, Déboa Meira, Shengyun Huang, Fan Yang, Bernd Rellinghaus, Mohamed Chaker, Dmytro F. Perepichka, Dongling Ma, _Nat. Commun._, **2023**, __14__, 541.
+Yannan Liu†, **Cheng-Hao Liu†**, Tushar Debnath, Yong Wang, Darius Pohl, Lucas V. Besteiro, Déboa Meira, Shengyun Huang, Fan Yang, Bernd Rellinghaus, Mohamed Chaker, Dmytro F. Perepichka, Dongling Ma, _Nat. Commun._, **2023**, _14_, 541.
 †: equal contribution 
 <div style="margin-bottom: 35px"></div>
 
@@ -46,7 +46,7 @@ Yannan Liu†, **Cheng-Hao Liu†**, Tushar Debnath, Yong Wang, Darius Pohl, Luc
     <img src="/images/15.png" alt="COF Phosphorescence" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Efficient Room-Temperature Phosphorescence of Covalent Organic Frameworks through Covalent Halogen Doping </span>](https://www.nature.com/articles/s41557-022-01070-4)** \
-Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmytro F. Perepichka, _Nat. Chem._, **2023**, __15__, 83.
+Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmytro F. Perepichka, _Nat. Chem._, **2023**, _15_, 83.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/acs.chemmater.2c00294">
