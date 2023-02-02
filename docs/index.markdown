@@ -27,7 +27,7 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 # Publications 
 ## 2023
 <a href="https://arxiv.org/abs/2302.00615">
-    <img src="/images/17.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/17.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">GFlowNets for AI-Driven Scientific Discovery</span>](https://arxiv.org/abs/2302.00615)** \
 Moksh Jain, Tristan Deleu, Jason Hartford **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _ArXiv_, **2023**, arXiv:2302.00615.
