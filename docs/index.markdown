@@ -10,7 +10,8 @@ permalink: /
         <br>
     </div>
     <div style="flex: 65%;">
-        I am a student of chemistry and computer science. I am in the third year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmitrii (Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
+        I am a student of chemistry and computer science. I am in the fourth year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmytro
+(Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
     </div> 
 </div>
 <br>
@@ -24,12 +25,28 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 <br>  
 
 # Publications 
+## 2023
+<a href="https://arxiv.org/abs/2302.00615">
+    <img src="/images/17.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">GFlowNets for AI-Driven Scientific Discovery</span>](https://arxiv.org/abs/2302.00615)** \
+Moksh Jain, Tristan Deleu, Jason Hartford **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _ArXiv_, **2023**, arXiv:2302.00615.
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://www.nature.com/articles/s41467-023-35981-8">
+    <img src="/images/16.jpg" alt="Silver MOF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Silver Nanoparticle Enhanced Metal-organic Matrix with Interface-engineering for Efficient Photocatalytic Hydrogen Evolution</span>](https://www.nature.com/articles/s41467-023-35981-8)** \
+Yannan Liu†, **Cheng-Hao Liu†**, Tushar Debnath, Yong Wang, Darius Pohl, Lucas V. Besteiro, Déboa Meira, Shengyun Huang, Fan Yang, Bernd Rellinghaus, Mohamed Chaker, Dmytro F. Perepichka, Dongling Ma, _Nat. Commun._, **2023**, __14__, 541.
+†: equal contribution 
+<div style="margin-bottom: 35px"></div>
+
 ## 2022
 <a href="https://www.nature.com/articles/s41557-022-01070-4">
-    <img src="/images/15.png" alt="COF Phosphrescence" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/15.png" alt="COF Phosphorescence" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Efficient Room-Temperature Phosphorescence of Covalent Organic Frameworks through Covalent Halogen Doping </span>](https://www.nature.com/articles/s41557-022-01070-4)** \
-Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmytro F. Perepichka, _Nat. Chem._, **2022**, in press.
+Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmytro F. Perepichka, _Nat. Chem._, **2023**, __15__, 83.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/acs.chemmater.2c00294">
