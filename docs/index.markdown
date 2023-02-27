@@ -34,7 +34,7 @@ Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Gar
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1039/D2TC05127C">
-    <img src="/images/17.png" alt="Nitrofluorene" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/17.png" alt="Nitrofluorene" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">Nitrofluorene-Based A–D–A Electron Acceptors for Organic Photovoltaics</span>](https://doi.org/10.1039/D2TC05127C)** \
 Yuxuan Che, Muhammad Rizwan Niazi, Ting Yu, Thierry Maris, **Cheng-Hao Liu**, Dongling Ma, Ricardo Izquierdo, Igor F. Perepichka, Dmytro F. Perepichka, _J. Mater. Chem. C._, **2023**, _in press_.
