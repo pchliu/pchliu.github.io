@@ -27,10 +27,17 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 # Publications 
 ## 2023
 <a href="https://arxiv.org/abs/2302.00615">
-    <img src="/images/17.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+    <img src="/images/18.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">GFlowNets for AI-Driven Scientific Discovery</span>](https://arxiv.org/abs/2302.00615)** \
 Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _ArXiv_, **2023**, arXiv:2302.00615.
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://doi.org/10.1039/D2TC05127C">
+    <img src="/images/17.jpg" alt="Nitrofluorene" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Nitrofluorene-Based A–D–A Electron Acceptors for Organic Photovoltaics</span>](https://doi.org/10.1039/D2TC05127C)** \
+Yuxuan Che, Muhammad Rizwan Niazi, Ting Yu, Thierry Maris, **Cheng-Hao Liu**, Dongling Ma, Ricardo Izquierdo, Igor F. Perepichka, Dmytro F. Perepichka, _J. Mater. Chem. C._, **2023**, _in press_.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://www.nature.com/articles/s41467-023-35981-8">
