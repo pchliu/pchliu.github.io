@@ -60,7 +60,7 @@ Ehsan Hamzehpoor, Cory Ruchlin, Yuze Tao, **Cheng-Hao Liu**, Hatem M. Titi, Dmyt
     <img src="/images/14.png" alt="HOF Band Structure" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black"> Vanishing Electronic Band-gap in Two-dimensional Hydrogen-Bonded Organic Frameworks</span>](https://doi.org/10.1021/acs.chemmater.2c00294)** \
-**Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, _34_, 3461-3467. Supplemental Cover.
+**Cheng-Hao Liu**, Allan Wei, Maïline Fok Cheung, Dmytro F. Perepichka, _Chem. Mater._, **2022**, _34_, 3461-3467. Supplemental Cover. Selected in the Virtual Issue [π-Conjugated Materials: Here, There, and Everywhere](https://pubs.acs.org/page/cmatex/vi/pi-conjugated-materials).
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1016/j.xcrp.2022.100858">
