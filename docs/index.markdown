@@ -26,7 +26,7 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2023
-<a href="https://doi.org/10.26434/chemrxiv-2023-1d5w8>
+<a href="https://doi.org/10.26434/chemrxiv-2023-1d5w8">
     <img src="/images/19.jpg" alt="COVID de novo" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">A community effort to discover small molecule SARS-CoV-2 inhibitors</span>](https://doi.org/10.26434/chemrxiv-2023-1d5w8)** \
