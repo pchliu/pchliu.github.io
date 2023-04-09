@@ -26,11 +26,18 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2023
+<a href="https://doi.org/10.26434/chemrxiv-2023-1d5w8>
+    <img src="/images/19.jpg" alt="COVID de novo" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">A community effort to discover small molecule SARS-CoV-2 inhibitors</span>](https://doi.org/10.26434/chemrxiv-2023-1d5w8)** \
+Johannes Schimunek et al., _ChemRxiv_, **2023**. DOI: 10.26434/chemrxiv-2023-1d5w8. 
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://arxiv.org/abs/2302.00615">
     <img src="/images/18.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">GFlowNets for AI-Driven Scientific Discovery</span>](https://arxiv.org/abs/2302.00615)** \
-Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _ArXiv_, **2023**, arXiv:2302.00615.
+Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _Digital Discovery_, **2023**, _accepted_. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1039/D2TC05127C">
