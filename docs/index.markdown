@@ -26,6 +26,14 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2023
+<a href="https://doi.org/10.26434/chemrxiv-2023-q1xbv">
+    <img src="/images/20.png" alt="Thiele's fluorocarbon" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Thiele’s Fluorocarbons: Stable Diradicaloids with Efficient Vis-NIR Fluorescence from a Zwitterionic Excited State</span>](https://doi.org/10.26434/chemrxiv-2023-q1xbv)** \
+**Cheng-Hao Liu**†, Zhechang He†, Cory Ruchlin†, Yuxuan Che, Kyle Somers, Dmytro F. Perepichka, _ChemRxiv_, **2023**. DOI: 10.26434/chemrxiv-2023-q1xbv. 
+†: equal contribution 
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://doi.org/10.26434/chemrxiv-2023-1d5w8">
     <img src="/images/19.jpg" alt="COVID de novo" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
@@ -37,7 +45,7 @@ Johannes Schimunek et al., _ChemRxiv_, **2023**. DOI: 10.26434/chemrxiv-2023-1d5
     <img src="/images/18.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">GFlowNets for AI-Driven Scientific Discovery</span>](https://arxiv.org/abs/2302.00615)** \
-Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _Digital Discovery_, **2023**, _accepted_. 
+Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _Digital Discovery_, **2023**, _in press_. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1039/D2TC05127C">
