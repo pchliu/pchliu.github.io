@@ -41,10 +41,10 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 Johannes Schimunek et al., _ChemRxiv_, **2023**. DOI: 10.26434/chemrxiv-2023-1d5w8. 
 <div style="margin-bottom: 35px"></div>
 
-<a href="https://arxiv.org/abs/2302.00615">
+<a href="https://doi.org/10.1039/D3DD00002H">
     <img src="/images/18.png" alt="GFlowNet Review" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
-- **[<span style="color:black">GFlowNets for AI-Driven Scientific Discovery</span>](https://arxiv.org/abs/2302.00615)** \
+- **[<span style="color:black">GFlowNets for AI-Driven Scientific Discovery</span>](https://doi.org/10.1039/D3DD00002H)** \
 Moksh Jain, Tristan Deleu, Jason Hartford, **Cheng-Hao Liu**, Alex Hernandez-Garcia, Yoshua Bengio, _Digital Discovery_, **2023**, _in press_. 
 <div style="margin-bottom: 35px"></div>
 
