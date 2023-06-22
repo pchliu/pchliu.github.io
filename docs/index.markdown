@@ -31,7 +31,6 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 </a>
 - **[<span style="color:black">Multi-Fidelity Active Learning with GFlowNets</span>](https://arxiv.org/abs/2306.11715)** \
 Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2306.11715
-†: equal contribution 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.26434/chemrxiv-2023-q1xbv">
