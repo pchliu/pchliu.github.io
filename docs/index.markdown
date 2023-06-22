@@ -26,6 +26,13 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2023
+<a href="https://">
+    <img src="/images/22.png" alt="Thompson sampling GFN" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+</a>
+- **[<span style="color:black">Thompson Sampling for Improved Exploration in GFlowNets</span>](https://)** \
+Jarrid Rector-Brooks, Kanika Madan, Moksh Jain, Maksym Korablyov, **Cheng-Hao Liu**, Sarath Chandar, Nikolay Malkin, Yoshua Bengio, _ICML SPIGM Workshop_, **2023**. 
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://https://arxiv.org/abs/2306.11715">
     <img src="/images/21.png" alt="Multifidelity GFN" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
