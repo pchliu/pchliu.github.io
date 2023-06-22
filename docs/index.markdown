@@ -26,11 +26,19 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 
 # Publications 
 ## 2023
+<a href="https://https://arxiv.org/abs/2306.11715">
+    <img src="/images/21.png" alt="Multifidelity GFN" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+</a>
+- **[<span style="color:black">Multi-Fidelity Active Learning with GFlowNets</span>](https://arxiv.org/abs/2306.11715)** \
+Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2306.11715
+†: equal contribution 
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://doi.org/10.26434/chemrxiv-2023-q1xbv">
     <img src="/images/20.png" alt="Thiele's fluorocarbon" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">Thiele’s Fluorocarbons: Stable Diradicaloids with Efficient Vis-NIR Fluorescence from a Zwitterionic Excited State</span>](https://doi.org/10.26434/chemrxiv-2023-q1xbv)** \
-**Cheng-Hao Liu**†, Zhechang He†, Cory Ruchlin†, Yuxuan Che, Kyle Somers, Dmytro F. Perepichka, _ChemRxiv_, **2023**. DOI: 10.26434/chemrxiv-2023-q1xbv. 
+**Cheng-Hao Liu**†, Zhechang He†, Cory Ruchlin†, Yuxuan Che, Kyle Somers, Dmytro F. Perepichka, _J. Am. Chem. Soc_, **2023**, _accepted_. DOI: 10.26434/chemrxiv-2023-q1xbv. 
 †: equal contribution 
 <div style="margin-bottom: 35px"></div>
 
