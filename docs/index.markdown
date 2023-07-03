@@ -29,7 +29,7 @@ Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.
 <a href="https://arxiv.org/abs/2306.17693">
     <img src="/images/22.png" alt="Thompson sampling GFN" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
-- **[<span style="color:black">Thompson Sampling for Improved Exploration in GFlowNets</span>](https://arxiv.org/abs/2306.17693** \
+- **[<span style="color:black">Thompson Sampling for Improved Exploration in GFlowNets</span>](https://arxiv.org/abs/2306.17693)** \
 Jarrid Rector-Brooks, Kanika Madan, Moksh Jain, Maksym Korablyov, **Cheng-Hao Liu**, Sarath Chandar, Nikolay Malkin, Yoshua Bengio, _ICML SPIGM Workshop_, **2023**. 
 <div style="margin-bottom: 35px"></div>
 
