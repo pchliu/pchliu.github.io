@@ -40,11 +40,11 @@ Jarrid Rector-Brooks, Kanika Madan, Moksh Jain, Maksym Korablyov, **Cheng-Hao Li
 Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2306.11715
 <div style="margin-bottom: 35px"></div>
 
-<a href="https://doi.org/10.26434/chemrxiv-2023-q1xbv">
+<a href="https://doi.org/10.1021/jacs.3c05009">
     <img src="/images/20.png" alt="Thiele's fluorocarbon" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
-- **[<span style="color:black">Thiele’s Fluorocarbons: Stable Diradicaloids with Efficient Vis-NIR Fluorescence from a Zwitterionic Excited State</span>](https://doi.org/10.26434/chemrxiv-2023-q1xbv)** \
-**Cheng-Hao Liu**†, Zhechang He†, Cory Ruchlin†, Yuxuan Che, Kyle Somers, Dmytro F. Perepichka, _J. Am. Chem. Soc_, **2023**, _accepted_. DOI: 10.26434/chemrxiv-2023-q1xbv. 
+- **[<span style="color:black">Thiele’s Fluorocarbons: Stable Diradicaloids with Efficient Vis-NIR Fluorescence from a Zwitterionic Excited State</span>](https://doi.org/10.1021/jacs.3c05009)** \
+**Cheng-Hao Liu**†, Zhechang He†, Cory Ruchlin†, Yuxuan Che, Kyle Somers, Dmytro F. Perepichka, _J. Am. Chem. Soc_, **2023**, _in press_. 
 †: equal contribution 
 <div style="margin-bottom: 35px"></div>
 
