@@ -10,17 +10,17 @@ permalink: /
         <br>
     </div>
     <div style="flex: 65%;">
-        I am a student of chemistry and computer science. I am in the fourth year of my Ph.D. study at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmytro
-(Dima) Perepichka</a>, and I am concurrently undergoing an internship at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
+        I am a student of chemistry and computer science. I am in the fifth year of my Ph.D. at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmytro
+(Dima) Perepichka</a>, and I am concurrently studying at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a co-founder of the protein design startup <a href="http://www.dreamfold.ai/">Dreamfold</a> (2021-present). I am also a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
     </div> 
 </div>
 <br>
-My current focus is on organic materials with strong electronic interactions: how does uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. In particular, I am interested in:
+My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. I am currently studying:
 
-* Supramolecular and framework materials
-* Representation and reinforcement learning
+* Stable radicals, supramolecular and framework materials
+* Generative active learning for materials and drug discovery
 
-Feel free to email me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.mcgill.ca). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
+Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.mcgill.ca). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
 <br>  
 
@@ -44,7 +44,7 @@ Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Be
     <img src="/images/20.png" alt="Thiele's fluorocarbon" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">Thiele’s Fluorocarbons: Stable Diradicaloids with Efficient Vis-NIR Fluorescence from a Zwitterionic Excited State</span>](https://doi.org/10.1021/jacs.3c05009)** \
-**Cheng-Hao Liu**†, Zhechang He†, Cory Ruchlin†, Yuxuan Che, Kyle Somers, Dmytro F. Perepichka, _J. Am. Chem. Soc_, **2023**, _in press_. 
+**Cheng-Hao Liu**†, Zhechang He†, Cory Ruchlin†, Yuxuan Che, Kyle Somers, Dmytro F. Perepichka, _J. Am. Chem. Soc_, **2023**, _145_, 15702. 
 †: equal contribution 
 <div style="margin-bottom: 35px"></div>
 
@@ -76,6 +76,7 @@ Yuxuan Che, Muhammad Rizwan Niazi, Ting Yu, Thierry Maris, **Cheng-Hao Liu**, Do
 Yannan Liu†, **Cheng-Hao Liu†**, Tushar Debnath, Yong Wang, Darius Pohl, Lucas V. Besteiro, Déboa Meira, Shengyun Huang, Fan Yang, Bernd Rellinghaus, Mohamed Chaker, Dmytro F. Perepichka, Dongling Ma, _Nat. Commun._, **2023**, _14_, 541.
 †: equal contribution 
 <div style="margin-bottom: 35px"></div>
+
 
 ## 2022
 <a href="https://www.nature.com/articles/s41557-022-01070-4">
@@ -120,6 +121,7 @@ Andrei Cristian Nica, Moksh Jain, Emmanuel Bengio, **Cheng-Hao Liu**, Maksym Kor
 Daling Cui, **Cheng-Hao Liu**, Federico Rosei, and Dmitrii F. Perepichka, _ACS Nano_, **2022**, _16_, 1560-1566.
 <div style="margin-bottom: 35px"></div>
 
+
 ## 2021
 <a href="https://doi.org/10.1007/s40242-021-1324-y">
     <img src="/images/9.png" alt="Glaser Coupling" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
@@ -137,8 +139,6 @@ Yannan Liu, Chuanshuang Chen, Jesus Valdez, Debora Motta Meira, Wanting He, Yong
 
 
 ## 2020
-
-
 <a href="https://arxiv.org/abs/2011.13042">
     <img src="/images/7.jpg" alt="RetroGNN" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
@@ -174,6 +174,7 @@ Lakshmi Vellanki, **Cheng-Hao Liu**, Malakalapalli Rajeswara Rao, Yulan Chen, Yu
 - **[<span style="color:black"> Understanding the Photovoltaic Behavior of A–D–A Molecular Semiconductors through a Permutation of End Groups</span>](https://pubs.acs.org/doi/abs/10.1021/acs.joc.9b01654)** \
 Yuxuan Che, Yuliang Zhang, Yali Yang, **Cheng-Hao Liu**, Ricardo Izquierdo, Steven Shuyong Xiao, and Dmitrii F. Perepichka. _J. Org. Chem._, **2020**, _85_, 52.
 <div style="margin-bottom: 35px"></div>
+
 
 ## 2019
 <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/anie.201910288">
