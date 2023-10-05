@@ -27,10 +27,17 @@ Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.li
 # Publications 
 ## 2023
 <a href="https://arxiv.org/abs/2310.02391">
-    <img src="/images/23.png" alt="FoldFlow" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+    <img src="/images/25.png" alt="FoldFlow" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">SE(3)-Stochastic Flow Matching for Protein Backbone Generation</span>](https://arxiv.org/abs/2310.02391)** \
 Avishek Joey Bose, Tara Akhound-Sadegh, Kilian Fatras, Guillaume Huguet, Jarrid Rector-Brooks, **Cheng-Hao Liu**, Andrei Cristian Nica, Maksym Korablyov, Michael Bronstein, Alexander Tong, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.02391
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://arxiv.org/abs/2310.02679">
+    <img src="/images/24.png" alt="DGFS" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+</a>
+- **[<span style="color:black">Diffusion Generate Flow Samplers: Improving Learning Signals through Partial Trajectory Optimization</span>](https://arxiv.org/abs/2310.02679)** \
+Dinghuai Zhang, Ricky Tian Qi Chen, **Cheng-Hao Liu**, Aaron Courville, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.02679.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2306.17693">
