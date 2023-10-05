@@ -36,7 +36,7 @@ Avishek Joey Bose, Tara Akhound-Sadegh, Kilian Fatras, Guillaume Huguet, Jarrid 
 <a href="https://arxiv.org/abs/2310.02679">
     <img src="/images/24.png" alt="DGFS" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
-- **[<span style="color:black">Diffusion Generate Flow Samplers: Improving Learning Signals through Partial Trajectory Optimization</span>](https://arxiv.org/abs/2310.02679)** \
+- **[<span style="color:black">Diffusion Generative Flow Samplers: Improving Learning Signals through Partial Trajectory Optimization</span>](https://arxiv.org/abs/2310.02679)** \
 Dinghuai Zhang, Ricky Tian Qi Chen, **Cheng-Hao Liu**, Aaron Courville, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.02679.
 <div style="margin-bottom: 35px"></div>
 
