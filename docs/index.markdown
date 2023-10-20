@@ -62,11 +62,11 @@ Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Be
 †: equal contribution 
 <div style="margin-bottom: 35px"></div>
 
-<a href="https://doi.org/10.26434/chemrxiv-2023-1d5w8">
+<a href="https://doi.org/10.1002/minf.202300262">
     <img src="/images/19.jpg" alt="COVID de novo" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black">A community effort to discover small molecule SARS-CoV-2 inhibitors</span>](https://doi.org/10.26434/chemrxiv-2023-1d5w8)** \
-Johannes Schimunek et al., _ChemRxiv_, **2023**. DOI: 10.26434/chemrxiv-2023-1d5w8. 
+- **[<span style="color:black">A community effort to discover small molecule SARS-CoV-2 inhibitors</span>](https://doi.org/10.1002/minf.202300262)** \
+Johannes Schimunek et al., _Mol. Inform._, **2023**. DOI: 10.1002/minf.202300262. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1039/D3DD00002H">
