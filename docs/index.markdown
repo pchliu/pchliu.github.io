@@ -40,6 +40,13 @@ Avishek Joey Bose, Tara Akhound-Sadegh, Kilian Fatras, Guillaume Huguet, Jarrid 
 Dinghuai Zhang, Ricky Tian Qi Chen, **Cheng-Hao Liu**, Aaron Courville, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.02679.
 <div style="margin-bottom: 35px"></div>
 
+<a href="https://arxiv.org/abs/2310.14782">
+    <img src="/images/23.png" alt="Conformation GFlowNet" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+</a>
+- **[<span style="color:black">Towards Equilibrium Molecular Conformation Generation with GFlowNets</span>](https://arxiv.org/abs/2310.14782)** \
+Alexandra Volokhova, Michał Koziarski, Alex Hernández-García, **Cheng-Hao Liu**, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alan Aspuru-Guzik, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.14782.
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://arxiv.org/abs/2306.17693">
     <img src="/images/22.png" alt="Thompson sampling GFN" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
