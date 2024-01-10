@@ -22,6 +22,7 @@ My research is focused on understanding how uncharted physical properties emerge
 
 Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.mcgill.ca). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
+**[News!]** I am co-organizing the workshop of [integrating Experimental and Generative platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR 2024](https://iclr.cc/Conferences/2024) in Vienna, Austria. We're collaborating with _[Cell Systems](https://www.cell.com/cell-systems/home)_ from [Cell Press](https://www.cell.com/), where top papers at GEM can be fast-tracked to _Cell Systems_. Please consider submitting and/or reviewing for the workshop!
 <br>  
 
 # Publications 
