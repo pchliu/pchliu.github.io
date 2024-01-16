@@ -31,21 +31,21 @@ Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.li
     <img src="/images/25.png" alt="FoldFlow" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">SE(3)-Stochastic Flow Matching for Protein Backbone Generation</span>](https://arxiv.org/abs/2310.02391)** \
-Avishek Joey Bose, Tara Akhound-Sadegh, Kilian Fatras, Guillaume Huguet, Jarrid Rector-Brooks, **Cheng-Hao Liu**, Andrei Cristian Nica, Maksym Korablyov, Michael Bronstein, Alexander Tong, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.02391
+Avishek Joey Bose, Tara Akhound-Sadegh, Kilian Fatras, Guillaume Huguet, Jarrid Rector-Brooks, **Cheng-Hao Liu**, Andrei Cristian Nica, Maksym Korablyov, Michael Bronstein, Alexander Tong, _ICLR_, **2024**. DOI: 10.48550/arXiv.2310.02391
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2310.02679">
     <img src="/images/24.png" alt="DGFS" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">Diffusion Generative Flow Samplers: Improving Learning Signals through Partial Trajectory Optimization</span>](https://arxiv.org/abs/2310.02679)** \
-Dinghuai Zhang, Ricky Tian Qi Chen, **Cheng-Hao Liu**, Aaron Courville, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.02679.
+Dinghuai Zhang, Ricky Tian Qi Chen, **Cheng-Hao Liu**, Aaron Courville, Yoshua Bengio, _ICLR_, **2024**. DOI: 10.48550/arXiv.2310.02679.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2310.14782">
     <img src="/images/23.png" alt="Conformation GFlowNet" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
 </a>
 - **[<span style="color:black">Towards Equilibrium Molecular Conformation Generation with GFlowNets</span>](https://arxiv.org/abs/2310.14782)** \
-Alexandra Volokhova, Michał Koziarski, Alex Hernández-García, **Cheng-Hao Liu**, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alan Aspuru-Guzik, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2310.14782.
+Alexandra Volokhova, Michał Koziarski, Alex Hernández-García, **Cheng-Hao Liu**, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alan Aspuru-Guzik, Yoshua Bengio, _NeurIPS AI4Mat Workshop_, **2023**. DOI: 10.48550/arXiv.2310.14782.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2306.17693">
@@ -59,7 +59,7 @@ Jarrid Rector-Brooks, Kanika Madan, Moksh Jain, Maksym Korablyov, **Cheng-Hao Li
     <img src="/images/21.png" alt="Multifidelity GFN" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">Multi-Fidelity Active Learning with GFlowNets</span>](https://arxiv.org/abs/2306.11715)** \
-Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Bengio, _ArXiv_, **2023**. DOI: 10.48550/arXiv.2306.11715
+Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Bengio, _NeurIPS RealML Workshop_, **2023**. DOI: 10.48550/arXiv.2306.11715
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/jacs.3c05009">
