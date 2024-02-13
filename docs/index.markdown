@@ -28,7 +28,7 @@ Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.li
 # Publications 
 ## 2024
 <a href="https://arxiv.org/abs/2402.06121">
-    <img src="/images/26.jpg" alt="DEM" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+    <img src="/images/26.png" alt="DEM" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
 </a>
 - **[<span style="color:black">Iterated Denoising Energy Matching for Sampling from Boltzmann Densities</span>](https://arxiv.org/abs/2402.06121)** \
 Tara Akhound-Sadegh, Jarrid Rector-Brooks, Avishek Joey Bose, Sarath Mittal, Pablo Lemos, **Cheng-Hao Liu**, Marcin Sendera, Siamak Ravanbakhsh, Gauthier Gidel, Yoshua Bengio, Nikolay Malkin, Alexander Tong, _arXiv_, **2024**. DOI: 10.48550/arXiv.2402.06121
