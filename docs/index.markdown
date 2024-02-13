@@ -27,7 +27,7 @@ Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.li
 
 # Publications 
 ## 2024
-<a href="https://arxiv.org/abs/2310.02391">
+<a href="https://arxiv.org/abs/2402.06121">
     <img src="/images/26.jpg" alt="DEM" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">Iterated Denoising Energy Matching for Sampling from Boltzmann Densities</span>](https://arxiv.org/abs/2402.06121)** \
