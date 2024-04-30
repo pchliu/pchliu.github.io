@@ -51,7 +51,7 @@ Dinghuai Zhang, Ricky Tian Qi Chen, **Cheng-Hao Liu**, Aaron Courville, Yoshua B
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://pubs.rsc.org/en/content/articlelanding/2024/dd/d4dd00023d">
-    <img src="/images/23.png" alt="Conformation GFlowNet" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
+    <img src="/images/23.png" alt="Conformation GFlowNet" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Towards Equilibrium Molecular Conformation Generation with GFlowNets</span>](https://pubs.rsc.org/en/content/articlelanding/2024/dd/d4dd00023d)** \
 Alexandra Volokhova, Michał Koziarski, Alex Hernández-García, **Cheng-Hao Liu**, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alan Aspuru-Guzik, Yoshua Bengio, _Digital Discovery_, **2024**, accepted. Also at _NeurIPS AI4Mat Workshop_, **2023**. DOI: 10.1039/D4DD00023D.
