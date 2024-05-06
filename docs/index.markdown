@@ -28,12 +28,19 @@ Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.li
 # Publications 
 ## 2024
 <a href="https://arxiv.org/abs/2405.01616">
-    <img src="/images/28.png" alt="LambdaZero" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
+    <img src="/images/28.png" alt="LambdaZero" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Generative Active Learning for the Search of Small-molecule Protein Binders</span>](https://arxiv.org/abs/2402.06121)** \
 Maksym Korablyov†, **Cheng-Hao Liu**†, Moksh Jain†, Almer M. van der Sloot†, Eric Jolicoeur†, Edward Ruediger†, Andrei Cristian Nica†, Emmanuel Bengio, Kostiantyn Lapchevskyi, Daniel St-Cyr, Doris Alexandra Schuetz, Victor Ion Butoi, Jarrid Rector-Brooks, Simon Blackburn, Leo Feng, Hadi Nekoei, SaiKrishna Gottipati, Priyesh Vijayan, Prateek Gupta, Ladislav Rampášek, Sasikanth Avancha, Pierre-Luc Bacon, William L. Hamilton, Brooks Paige, Sanchit Misra, Stanislaw Kamil Jastrzebski, Bharat Kaul, Doina Precup, José Miguel Hernández-Lobato, Marwin Segler, Michael M. Bronstein, Anne Marinier, Mike Tyers, Yoshua Bengio, _ICLR GEM Workshop_, **2024**. DOI: 10.48550/arXiv.2405.01616
 <div style="margin-bottom: 35px"></div>
 †: equal contribution
+
+<a href="https://doi.org/10.1002/aesr.202400051">
+    <img src="/images/27.png" alt="SodiumBattery" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
+</a>
+- **[<span style="color:black">Stabilization of Na-ion Cathode Surfaces: Combinatorial Experiments with Insights from Machine Learning Models</span>](https://doi.org/10.1002/aesr.202400051)** \
+Shipeng Jia, Marzieh Abdolhosseini , **Cheng-Hao Liu**, Antranik Jonderian, Yixuan Li, Hunbo Kwak, Shinichi Kumakura, Maddison Eisnor, Michael Sieffert, Eric McCalla, _Adv. Energy Sustainability Res._, **2024**. DOI: 10.1002/aesr.202400051
+<div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2402.06121">
     <img src="/images/26.png" alt="DEM" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
