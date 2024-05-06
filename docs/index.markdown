@@ -35,13 +35,6 @@ Maksym Korablyov†, **Cheng-Hao Liu**†, Moksh Jain†, Almer M. van der Sloot
 †: equal contribution
 <div style="margin-bottom: 35px"></div>
 
-<a href="https://doi.org/10.1002/aesr.202400051">
-    <img src="/images/27.png" alt="SodiumBattery" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
-</a>
-- **[<span style="color:black">Stabilization of Na-ion Cathode Surfaces: Combinatorial Experiments with Insights from Machine Learning Models</span>](https://doi.org/10.1002/aesr.202400051)** \
-Shipeng Jia, Marzieh Abdolhosseini , **Cheng-Hao Liu**, Antranik Jonderian, Yixuan Li, Hunbo Kwak, Shinichi Kumakura, Maddison Eisnor, Michael Sieffert, Eric McCalla, _Adv. Energy Sustainability Res._, **2024**. DOI: 10.1002/aesr.202400051
-<div style="margin-bottom: 35px"></div>
-
 <a href="https://arxiv.org/abs/2402.06121">
     <img src="/images/26.png" alt="DEM" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
 </a>
