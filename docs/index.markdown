@@ -17,7 +17,7 @@ permalink: /
 <br>
 My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.mcgill.ca). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
-**[News!]** I am co-organizing the workshop of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR 2025](https://iclr.cc/Conferences/2025) in Singapore. We're collaborating with _[Nature Biotechnology](https://www.nature.com/nbt/)_, where top papers at GEM can be fast-tracked to _Nat. Biotech._. Please consider submitting and/or reviewing for the workshop! The previous version of GEM at ICLR 2024 can be found [here](https://www.gembio.ai/2024).
+**[News!]** I am co-organizing the workshop of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR 2025](https://iclr.cc/Conferences/2025) in Singapore. We're collaborating with _[Nature Biotechnology](https://www.nature.com/nbt/)_, where top papers at GEM can be fast-tracked to _Nat. Biotech._ Please consider submitting and/or reviewing for the workshop! The previous version of GEM at ICLR 2024 can be found [here](https://www.gembio.ai/2024).
 <br>  
 
 # Publications 
