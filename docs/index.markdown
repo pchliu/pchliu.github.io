@@ -34,7 +34,7 @@ Jarrid Rector-Brooks, Mohsin Hasan, Zhangzhi Peng, Zachary Quinn, **Cheng-Hao Li
     <img src="/images/31.png" alt="BifurcatedGFN" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Flow Factorization for Efficient Generative Flow Networks</span>](https://arxiv.org/abs/2406.01901)** \
-Chunhui Li, Jiashun Liu, **Cheng-Hao Liu**, Dianbo Liu, Qingpeng Cai, Ling Pan, _AAAI_, **2024**. Oral presentation.
+Jiashun Liu, Chunhui Li, **Cheng-Hao Liu**, Dianbo Liu, Qingpeng Cai, Ling Pan, _AAAI_, **2024**. Oral presentation.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2406.08506">
