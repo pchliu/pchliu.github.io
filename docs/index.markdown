@@ -10,23 +10,47 @@ permalink: /
         <br>
     </div>
     <div style="flex: 65%;">
-        I am a student of chemistry and computer science. I am in the fifth year of my Ph.D. at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-present) supervised by <a href="http://group.perepichka.com/">Prof. Dmytro
-(Dima) Perepichka</a>, and I am concurrently studying at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a co-founder of the protein design startup <a href="http://www.dreamfold.ai/">Dreamfold</a> (2021-present). I am also a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-present). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
+        I am a student of chemistry and computer science. I am a postdoctoral fellow at <a href="https://cce.caltech.edu/">Caltech</a> supervised by <a href="http://fhalab.caltech.edu/">Prof. Frances Arnold</a> (2025-present). I completed by my Ph.D. at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-2024) supervised by <a href="http://group.perepichka.com/">Prof. Dmytro
+(Dima) Perepichka</a>, and I concurrently studied at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I am a co-founder of the protein design startup <a href="http://www.dreamfold.ai/">Dreamfold</a> (2021-2025). I was a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-2024). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
     </div> 
 </div>
 <br>
-My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. I am currently studying:
+My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.mcgill.ca). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
-* Stable radicals, supramolecular and framework materials
-* Generative active learning for materials and drug discovery
-
-Feel free to reach out to me at [chenghao.liu@mail.mcgill.ca](mailto:chenghao.liu@mail.mcgill.ca). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
-
-**[News!]** I am co-organizing the workshop of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR 2024](https://iclr.cc/Conferences/2024) in Vienna, Austria. We're collaborating with _[Cell Systems](https://www.cell.com/cell-systems/home)_ from [Cell Press](https://www.cell.com/), where top papers at GEM can be fast-tracked to _Cell Systems_. Please consider submitting and/or reviewing for the workshop!
+**[News!]** I am co-organizing the workshop of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR 2025](https://iclr.cc/Conferences/2025) in Singapore. We're collaborating with _[Nature Biotechnology](https://www.nature.com/nbt/)_, where top papers at GEM can be fast-tracked to _Nat. Biotech._. Please consider submitting and/or reviewing for the workshop! The previous version of GEM at ICLR 2024 can be found [here](https://www.gembio.ai/2024).
 <br>  
 
 # Publications 
 ## 2024
+<a href="https://arxiv.org/abs/2410.08134">
+    <img src="/images/32.png" alt="LambdaZero" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Steering Masked Discrete Diffusion Models via Discrete Denoising Posterior Prediction</span>](https://arxiv.org/abs/2410.08134)** \
+Jarrid Rector-Brooks, Mohsin Hasan, Zhangzhi Peng, Zachary Quinn, **Cheng-Hao Liu**, Sarthak Mittal, Nouha Dziri, Michael Bronstein, Yoshua Bengio, Pranam Chatterjee, Alexander Tong, Avishek Joey Bose, _under review_. DOI: 10.48550/arXiv.2410.08134
+†: equal contribution
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://arxiv.org/abs/2406.01901">
+    <img src="/images/31.png" alt="BifurcatedGFN" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Flow Factorization for Efficient Generative Flow Networks</span>](https://arxiv.org/abs/2406.01901)** \
+Chunhui Li, Jiashun Liu, **Cheng-Hao Liu**, Dianbo Liu, Qingpeng Cai, Ling Pan, _AAAI_, **2024**. Oral presentation.
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://arxiv.org/abs/2406.08506">
+    <img src="/images/30.png" alt="RGFN" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">RGFN: Synthesizable Molecular Generation Using GFlowNets</span>](https://arxiv.org/abs/2406.08506)** \
+Michał Koziarski, Andrei Rekesh, Dmytro Shevchuk, Almer van der Sloot, Piotr Gaiński, Yoshua Bengio, **Cheng-Hao Liu**, Mike Tyers, Robert A. Batey, _NeurIPS_, **2024**. 
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://arxiv.org/abs/2405.20313">
+    <img src="/images/29.png" alt="FoldFlow2" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Sequence-Augmented SE(3)-Flow Matching For Conditional Protein Backbone Generation</span>](https://arxiv.org/abs/2405.20313)** \
+Guillaume Huguet, James Vuckovic, Kilian Fatras, Eric Thibodeau-Laufer, Pablo Lemos, Riashat Islam, **Cheng-Hao Liu**, Jarrid Rector-Brooks, Tara Akhound-Sadegh, Michael Bronstein, Alexander Tong, Avishek Joey Bose, _NeurIPS_, **2024**. 
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://arxiv.org/abs/2405.01616">
     <img src="/images/28.png" alt="LambdaZero" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
@@ -69,7 +93,7 @@ Dinghuai Zhang, Ricky Tian Qi Chen, **Cheng-Hao Liu**, Aaron Courville, Yoshua B
     <img src="/images/23.png" alt="Conformation GFlowNet" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Towards Equilibrium Molecular Conformation Generation with GFlowNets</span>](https://pubs.rsc.org/en/content/articlelanding/2024/dd/d4dd00023d)** \
-Alexandra Volokhova, Michał Koziarski, Alex Hernández-García, **Cheng-Hao Liu**, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alan Aspuru-Guzik, Yoshua Bengio, _Digital Discovery_, **2024**, accepted. Also at _NeurIPS AI4Mat Workshop_, **2023**. DOI: 10.1039/D4DD00023D.
+Alexandra Volokhova, Michał Koziarski, Alex Hernández-García, **Cheng-Hao Liu**, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alan Aspuru-Guzik, Yoshua Bengio, _Digital Discovery_, **2024**, _3_, 1038-1047. Also at _NeurIPS AI4Mat Workshop_, **2023**. DOI: 10.1039/D4DD00023D.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2306.17693">
@@ -83,7 +107,7 @@ Jarrid Rector-Brooks, Kanika Madan, Moksh Jain, Maksym Korablyov, **Cheng-Hao Li
     <img src="/images/21.png" alt="Multifidelity GFN" style="display: block; margin-left: auto; margin-right: auto; width: 45%!important;" /> 
 </a>
 - **[<span style="color:black">Multi-Fidelity Active Learning with GFlowNets</span>](https://arxiv.org/abs/2306.11715)** \
-Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Bengio, _NeurIPS RealML Workshop_, **2023**. DOI: 10.48550/arXiv.2306.11715
+Alex Hernández-García, Nikita Saxena, Moksh Jain, **Cheng-Hao Liu**, Yoshua Bengio, _TMLR_, **2024**. Also at _NeurIPS RealML Workshop_, **2023**. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/jacs.3c05009">
