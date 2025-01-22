@@ -26,7 +26,7 @@ My research is focused on understanding how uncharted physical properties emerge
     <img src="/images/32.png" alt="LambdaZero" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Steering Masked Discrete Diffusion Models via Discrete Denoising Posterior Prediction</span>](https://arxiv.org/abs/2410.08134)** \
-Jarrid Rector-Brooks, Mohsin Hasan, Zhangzhi Peng, Zachary Quinn, **Cheng-Hao Liu**, Sarthak Mittal, Nouha Dziri, Michael Bronstein, Yoshua Bengio, Pranam Chatterjee, Alexander Tong, Avishek Joey Bose, _under review_. DOI: 10.48550/arXiv.2410.08134
+Jarrid Rector-Brooks, Mohsin Hasan, Zhangzhi Peng, Zachary Quinn, **Cheng-Hao Liu**, Sarthak Mittal, Nouha Dziri, Michael Bronstein, Yoshua Bengio, Pranam Chatterjee, Alexander Tong, Avishek Joey Bose, _ICLR_, **2025**.
 †: equal contribution
 <div style="margin-bottom: 35px"></div>
 
