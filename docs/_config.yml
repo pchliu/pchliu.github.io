@@ -21,9 +21,9 @@
 title: Chenghao Liu
 email: chenghao.liu@mail.mcgill.ca
 
-tagline: Ph.D. student at McGill & Mila
+tagline: Postdoc at Caltech
 description: >- # this means to ignore newlines until "baseurl:"
-  Chenghao is a student of both chemistry and computer science - a Ph.D. student at McGill University supervised by Prof. Dmitrii Perepichka, and an intern at Mila with Prof. Yoshua Bengio and Prof. William Hamilton. Chenghao focuses on the design and understanding of organic materials with strong electronic interactions.
+  Chenghao is a student of chemistry and computer science. He is currently a postdoctoral fellow at Caltech supervised by Frances Arnold. He obtained his Ph.D. studying with Dima Perepichka at McGill University and Yoshua Bengio at Mila. Chenghao studies the design of uncharted physical properties that emerge from molecular and supramolecular interactions.
 
 url: "https://pchliu.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 baseurl: ""
