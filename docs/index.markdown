@@ -21,9 +21,21 @@ My research is focused on understanding how uncharted physical properties emerge
 <br>  
 
 # Publications 
+## 2025
+<a href="https://arxiv.org/html/2502.14842">
+    <img src="/images/34.png" alt="STGG+AL" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Generating π-Functional Molecules Using STGG+ with Active Learning</span>](https://arxiv.org/html/2502.14842)** \
+Alexia Jolicoeur-Martineau, Yan Zhang, Boris Knyazev, Artisde Baratin, **Cheng-Hao Liu**, _under review_. **2025**. DOI: 10.48550/arXiv.2502.14842
+<div style="margin-bottom: 35px"></div>
+
+- **[<span style="color:black">[Invited News and Views] Bilayer Covalent Organic Frameworks Take a Twist</span>](https://doi.org/10.1038/s41557-025-01782-3)** \
+**Cheng-Hao Liu**, Dmytro F. Perepichka, _Nat. Chem._, **2025**. _Not peer-reviewed_.
+<div style="margin-bottom: 35px"></div>
+
 ## 2024
 <a href="https://arxiv.org/abs/2410.08134">
-    <img src="/images/32.png" alt="LambdaZero" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/32.png" alt="DDPP" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Steering Masked Discrete Diffusion Models via Discrete Denoising Posterior Prediction</span>](https://arxiv.org/abs/2410.08134)** \
 Jarrid Rector-Brooks, Mohsin Hasan, Zhangzhi Peng, Zachary Quinn, **Cheng-Hao Liu**, Sarthak Mittal, Nouha Dziri, Michael Bronstein, Yoshua Bengio, Pranam Chatterjee, Alexander Tong, Avishek Joey Bose, _ICLR_, **2025**.
