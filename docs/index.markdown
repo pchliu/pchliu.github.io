@@ -36,7 +36,7 @@ Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Goha
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2502.14842">
-    <img src="/images/35.png" alt="STGG+AL" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/35.jpg" alt="STGG+AL" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Generating π-Functional Molecules Using STGG+ with Active Learning</span>](https://arxiv.org/abs/2502.14842)** \
 Alexia Jolicoeur-Martineau, Yan Zhang, Boris Knyazev, Artisde Baratin, **Cheng-Hao Liu**, _under review_. **2025**. DOI: 10.48550/arXiv.250214842. Also Spotlight at _ICLR Machine Learning Multiscale Processes Workshop_, **2025**.
