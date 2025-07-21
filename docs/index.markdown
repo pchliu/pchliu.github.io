@@ -16,7 +16,7 @@ permalink: /
 <br>
 My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. Feel free to reach out to me at [chl@caltech.edu](mailto:chl@caltech.edu). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
-**[News!]** I am a co-organizer of the workshop of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR 2025](https://iclr.cc/Conferences/2025) in Singapore. We collaborated with _[Nature Biotechnology](https://www.nature.com/nbt/)_, where top papers at GEM were fast-tracked to _Nat. Biotech._ The previous version of GEM at ICLR 2024 can be found [here](https://www.gembio.ai/2024). Please consider submitting and/or reviewing for the workshop! 
+I am an organizer of the workshop series of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR](https://iclr.cc/). GEM at ICLR'25 was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna. Stay tuned for our next workshop.
 <br>  
 
 # Publications 
@@ -29,10 +29,10 @@ Andrei Rekesh, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio, R
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.26434/chemrxiv-2025-mr7kv">
-    <img src="/images/36.png" alt="Iso-Tang-COF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/36.jpg" alt="Iso-Tang-COF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Structural Control of Band Gap and Polaron Delocalization in 2D Azatriangulene Covalent Organic Frameworks</span>](https://doi.org/10.26434/chemrxiv-2025-mr7kv)** \
-Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Gohari, **Cheng-Hao Liu**, Zhenzhe Zhang, Rustam Z Khaliullin, Dmytro F Perepichka, _under review_. **2025**. DOI: 10.26434/chemrxiv-2025-mr7kv
+Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Gohari, **Cheng-Hao Liu**, Zhenzhe Zhang, Rustam Z. Khaliullin, Dmytro F. Perepichka, _under review_. **2025**. DOI: 10.26434/chemrxiv-2025-mr7kv
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2502.14842">
