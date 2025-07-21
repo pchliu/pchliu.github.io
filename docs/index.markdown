@@ -52,7 +52,7 @@ Francesca-Zhoufan Li, Lukas Alexander Radtke, Kadina E Johnston, **Cheng-Hao Liu
 <a href="https://doi.org/10.1038/s41557-025-01782-3">
     <img src="/images/33.jpg" alt="Bilayer_COF" style="display: block; margin-left: auto; margin-right: auto; width: 40%!important;" /> 
 </a>
-- **[<span style="color:black">[Invited News and Views] Bilayer Covalent Organic Frameworks Take a Twist</span>](https://doi.org/10.1038/s41557-025-01782-3)** \
+- **[<span style="color:black">\[Invited News and Views\] Bilayer Covalent Organic Frameworks Take a Twist</span>](https://doi.org/10.1038/s41557-025-01782-3)** \
 **Cheng-Hao Liu**, Dmytro F. Perepichka, _Nat. Chem._, **2025**. _Not peer-reviewed_. DOI: 10.1038/s41557-025-01782-3
 <div style="margin-bottom: 35px"></div>
 
