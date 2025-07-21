@@ -10,7 +10,7 @@ permalink: /
         <br>
     </div>
     <div style="flex: 65%;">
-        I am a student of chemistry and computer science. I am a postdoctoral fellow at <a href="https://cce.caltech.edu/">Caltech</a> supervised by <a href="http://fhalab.caltech.edu/">Prof. Frances Arnold</a> (2025-present). I am a <a href="https://www.futurehouse.org/">FutureHouse</a> postdoc fellow (2025-present). I completed by my Ph.D. at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-2024) supervised by <a href="http://group.perepichka.com/">Prof. Dmytro (Dima) Perepichka</a>, and I concurrently studied at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I was a co-founder of the protein design startup <a href="http://www.dreamfold.ai/">Dreamfold</a> (2021-2025). I was a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-2024). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
+        I am a student of chemistry and computer science. I am a postdoctoral fellow at <a href="https://cce.caltech.edu/">Caltech</a> supervised by <a href="http://fhalab.caltech.edu/">Prof. Frances Arnold</a> (2025-present). I completed by my Ph.D. at <a href="https://www.mcgill.ca/chemistry">McGill University</a> (2019-2024) supervised by <a href="http://group.perepichka.com/">Prof. Dmytro (Dima) Perepichka</a>, and I concurrently studied at <a href="https://mila.quebec">Mila</a> with <a href="https://yoshuabengio.org">Prof. Yoshua Bengio</a>. I was a co-founder of the protein design startup <a href="http://www.dreamfold.ai/">Dreamfold</a> (2021-2025). I was a <a href="https://vanier.gc.ca/en/scholar_search-chercheur_recherche_2021.html#detail-panel2">Vanier scholar</a> (2021-2024). I obtained my BSc (Hons) from McGill University (2016-2019) working with Prof. Perepichka, and earlier with <a href="https://www.mcgill.ca/eps/hesse">Prof. Reinhard Hesse</a> in geology. I have also been supervised by <a href="https://ca.linkedin.com/in/jean-michel-sellier-002876173">Dr. Jean-Michel Sellier</a> at Mila. Before undergraduate studies, I spent my younger years in Germany, the Netherlands, and China. 
     </div> 
 </div>
 <br>
@@ -25,21 +25,21 @@ My research is focused on understanding how uncharted physical properties emerge
     <img src="/images/37.jpg" alt="SynCoGen" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling</span>](https://arxiv.org/abs/2507.11818)** \
-Andrei Rekesh, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio, Robert A. Batey, Mike Tyers, Michał Koziarski, **Cheng-Hao Liu**, _under review_. **2025**. DOI: 10.48550/arXiv.
+Andrei Rekesh, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio, Robert A. Batey, Mike Tyers, Michał Koziarski, **Cheng-Hao Liu**, _under review_. **2025**. DOI: 10.48550/arXiv.2507.11818
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.26434/chemrxiv-2025-mr7kv">
     <img src="/images/36.png" alt="Iso-Tang-COF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Structural Control of Band Gap and Polaron Delocalization in 2D Azatriangulene Covalent Organic Frameworks</span>](https://doi.org/10.26434/chemrxiv-2025-mr7kv)** \
-Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Gohari, **Cheng-Hao Liu**, Zhenzhe Zhang, Rustam Z Khaliullin, Dmytro F Perepichka, _under review_. **2025**. DOI: 10.26434/chemrxiv-2025-mr7kv.
+Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Gohari, **Cheng-Hao Liu**, Zhenzhe Zhang, Rustam Z Khaliullin, Dmytro F Perepichka, _under review_. **2025**. DOI: 10.26434/chemrxiv-2025-mr7kv
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2502.14842">
     <img src="/images/35.png" alt="STGG+AL" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Generating π-Functional Molecules Using STGG+ with Active Learning</span>](https://arxiv.org/abs/2502.14842)** \
-Alexia Jolicoeur-Martineau, Yan Zhang, Boris Knyazev, Artisde Baratin, **Cheng-Hao Liu**, _under review_. **2025**. DOI: 10.48550/arXiv.2502. Also Spotlight at _ICLR Machine Learning Multiscale Processes Workshop_, **2025**.
+Alexia Jolicoeur-Martineau, Yan Zhang, Boris Knyazev, Artisde Baratin, **Cheng-Hao Liu**, _under review_. **2025**. DOI: 10.48550/arXiv.250214842. Also Spotlight at _ICLR Machine Learning Multiscale Processes Workshop_, **2025**.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://openreview.net/forum?id=IqPlnXw1BJ">
@@ -50,10 +50,10 @@ Francesca-Zhoufan Li, Lukas Alexander Radtke, Kadina E Johnston, **Cheng-Hao Liu
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1038/s41557-025-01782-3">
-    <img src="/images/33.jpg" alt="Bilayer_COF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/33.jpg" alt="Bilayer_COF" style="display: block; margin-left: auto; margin-right: auto; width: 40%!important;" /> 
 </a>
 - **[<span style="color:black">[Invited News and Views] Bilayer Covalent Organic Frameworks Take a Twist</span>](https://doi.org/10.1038/s41557-025-01782-3)** \
-**Cheng-Hao Liu**, Dmytro F. Perepichka, _Nat. Chem._, **2025**. _Not peer-reviewed_.
+**Cheng-Hao Liu**, Dmytro F. Perepichka, _Nat. Chem._, **2025**. _Not peer-reviewed_. DOI: 10.1038/s41557-025-01782-3
 <div style="margin-bottom: 35px"></div>
 
 ## 2024
