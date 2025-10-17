@@ -23,7 +23,7 @@ I am an organizer of the workshop series of [integrating Generative and Experime
 †: equal contribution; \*: corresponding author
 ## 2025
 <a href="https://doi.org/10.26434/chemrxiv-2025-9f5ts">
-    <img src="/images/38.jpg" alt="BatteryBO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+    <img src="/images/38.png" alt="BatteryBO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Navigating Ternary Doping in Li-ion Cathodes with Closed-loop Multi-objective Bayesian Optimization</span>](https://doi.org/10.26434/chemrxiv-2025-9f5ts)** \
 Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _under review_. **2025**. DOI: 10.26434/chemrxiv-2025-9f5ts
