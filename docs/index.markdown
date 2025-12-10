@@ -14,14 +14,21 @@ permalink: /
     </div> 
 </div>
 <br>
-My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. From a chemistry perspective, I am broadly interested in electronically- or catalytically-functional systems. On the machine learning side, I am interested in generative modelling and active learning. Feel free to reach out to me at [chl@caltech.edu](mailto:chl@caltech.edu). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
+My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. From a chemistry perspective, I am broadly interested in electronically- or catalytically-functional systems. On the machine learning side, I am interested in global vs local search using generative modelling and active learning. Feel free to reach out to me at [chl@caltech.edu](mailto:chl@caltech.edu). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
-I am an organizer of the workshop series of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR](https://iclr.cc/). GEM at ICLR'25 was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna. Stay tuned for our next workshop.
+I am the lead organizer of the workshop series of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR](https://iclr.cc/). GEM at ICLR'26 will be held in Rio de Janeiro, Please consider submitting a paper and/or reviewing for the workshop. GEM at ICLR'25 was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna. 
 <br>  
 
 # Publications 
 †: equal contribution; \*: corresponding author
 ## 2025
+<a href="https://doi.org/10.48550/arXiv.2512.06987">
+    <img src="/images/39.jpg" alt="OXtal" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">OXtal: an All-Atom Diffusion Model for Organic Crystal Structure Prediction</span>](https://arxiv.org/abs/)** \
+Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong,  Cheng-Hao Liu\*, _under review_. **2025**. DOI: 10.48550/arXiv.2512.06987.
+<div style="margin-bottom: 35px"></div>
+
 <a href="https://doi.org/10.26434/chemrxiv-2025-9f5ts">
     <img src="/images/38.png" alt="BatteryBO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
