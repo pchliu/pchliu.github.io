@@ -16,7 +16,7 @@ permalink: /
 <br>
 My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. From a chemistry perspective, I am broadly interested in electronically- or catalytically-functional systems. On the machine learning side, I am interested in global vs local search using generative modelling and active learning. Feel free to reach out to me at [chl@caltech.edu](mailto:chl@caltech.edu). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
-I am the lead organizer of the workshop series of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR](https://iclr.cc/). GEM at ICLR'26 will be held in Rio de Janeiro, Please consider submitting a paper and/or reviewing for the workshop. GEM at ICLR'25 was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna. 
+I am the lead organizer of the workshop series of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR](https://iclr.cc/). GEM at ICLR'26 will be held in Rio de Janeiro, Please consider submitting a paper and/or reviewing for the workshop. [GEM at ICLR'25](http://gembio.ai/2025) was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna. 
 <br>  
 
 # Publications 
