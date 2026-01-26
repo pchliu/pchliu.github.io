@@ -21,12 +21,20 @@ I am the lead organizer of the workshop series of [integrating Generative and Ex
 
 # Publications 
 †: equal contribution; \*: corresponding author
+## 2026
+<a href="https://doi.org/10.26434/chemrxiv-2025-k0r7h">
+    <img src="/images/40.jpg" alt="Merocynanine" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">Merocyanine-linked Zwitter-ionic Covalent Organic Frameworks</span>](https://doi.org/10.26434/chemrxiv-2025-k0r7h)** \
+Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, and Dmytro F. Perepichka\*, _under review_. **2026**. DOI: 10.26434/chemrxiv-2025-k0r7h
+<div style="margin-bottom: 35px"></div>
+
 ## 2025
 <a href="https://doi.org/10.48550/arXiv.2512.06987">
     <img src="/images/39.jpg" alt="OXtal" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">OXtal: an All-Atom Diffusion Model for Organic Crystal Structure Prediction</span>](https://doi.org/10.48550/arXiv.2512.06987)** \
-Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong,  **Cheng-Hao Liu\***, _under review_. **2025**. DOI: 10.48550/arXiv.2512.06987.
+Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong,  **Cheng-Hao Liu\***, _ICLR__. **2026**. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.26434/chemrxiv-2025-9f5ts">
@@ -40,7 +48,7 @@ Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipe
     <img src="/images/37.jpg" alt="SynCoGen" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling</span>](https://arxiv.org/abs/2507.11818)** \
-Andrei Rekesh\*, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio, Robert A. Batey, Mike Tyers, Michał Koziarski, **Cheng-Hao Liu**\*, _under review_. **2025**. DOI: 10.48550/arXiv.2507.11818
+Andrei Rekesh\*, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio, Robert A. Batey, Mike Tyers, Michał Koziarski, **Cheng-Hao Liu**\*, _ICLR_. **2026**. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/jacs.5c10041">
@@ -54,7 +62,7 @@ Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Goha
     <img src="/images/35.jpg" alt="STGG+AL" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Generating π-Functional Molecules Using STGG+ with Active Learning</span>](https://arxiv.org/abs/2502.14842)** \
-Alexia Jolicoeur-Martineau\*, Yan Zhang, Boris Knyazev, Artisde Baratin, **Cheng-Hao Liu**, _under review_. **2025**. DOI: 10.48550/arXiv.250214842. Also Spotlight at _ICLR Machine Learning Multiscale Processes Workshop_, **2025**.
+Alexia Jolicoeur-Martineau\*, Yan Zhang, Boris Knyazev, Artisde Baratin, **Cheng-Hao Liu**, _ICLR Machine Learning Multiscale Processes Workshop_, **2025**. Spotlight presentation.
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://openreview.net/forum?id=IqPlnXw1BJ">
@@ -111,7 +119,7 @@ Maksym Korablyov†, **Cheng-Hao Liu**†\*, Moksh Jain†\*, Almer M. van der S
     <img src="/images/27.jpg" alt="SodiumBattery" style="display: block; margin-left: auto; margin-right: auto; width: 30%!important;" /> 
 </a>
 - **[<span style="color:black">Stabilization of Na-ion Cathode Surfaces: Combinatorial Experiments with Insights from Machine Learning Models</span>](https://doi.org/10.1002/aesr.202400051)** \
-Shipeng Jia, Marzieh Abdolhosseini , **Cheng-Hao Liu**, Antranik Jonderian, Yixuan Li, Hunbo Kwak, Shinichi Kumakura, Maddison Eisnor, Michael Sieffert, Eric McCalla\*, _Adv. Energy Sustainability Res._, **2024**. DOI: 10.1002/aesr.202400051
+Shipeng Jia, Marzieh Abdolhosseini , **Cheng-Hao Liu**, Antranik Jonderian, Yixuan Li, Hunbo Kwak, Shinichi Kumakura, Maddison Eisnor, Michael Sieffert, Eric McCalla\*, _Adv. Energy Sustainability Res._, **2024**, _5_, 2400051. DOI: 10.1002/aesr.202400051
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2402.06121">
