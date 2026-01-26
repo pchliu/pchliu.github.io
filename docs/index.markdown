@@ -34,7 +34,7 @@ Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yu
     <img src="/images/39.jpg" alt="OXtal" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">OXtal: an All-Atom Diffusion Model for Organic Crystal Structure Prediction</span>](https://doi.org/10.48550/arXiv.2512.06987)** \
-Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong,  **Cheng-Hao Liu\***, _ICLR_. **2026**. 
+Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong,  **Cheng-Hao Liu\***, _ICLR_, **2026**. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.26434/chemrxiv-2025-9f5ts">
@@ -48,7 +48,7 @@ Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipe
     <img src="/images/37.jpg" alt="SynCoGen" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling</span>](https://arxiv.org/abs/2507.11818)** \
-Andrei Rekesh\*, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio, Robert A. Batey, Mike Tyers, Michał Koziarski, **Cheng-Hao Liu**\*, _ICLR_. **2026**. 
+Andrei Rekesh\*, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio, Robert A. Batey, Mike Tyers, Michał Koziarski, **Cheng-Hao Liu**\*, _ICLR_, **2026**. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.1021/jacs.5c10041">
