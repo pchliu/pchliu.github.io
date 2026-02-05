@@ -41,7 +41,7 @@ Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, K
     <img src="/images/38.jpg" alt="BatteryBO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Navigating Ternary Doping in Li-ion Cathodes with Closed-loop Multi-objective Bayesian Optimization</span>](https://doi.org/10.26434/chemrxiv-2025-9f5ts)** \
-Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _under review_. **2025**. DOI: 10.26434/chemrxiv-2025-9f5ts
+Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _Adv. Mater._, **2026**, accepted. DOI: 10.26434/chemrxiv-2025-9f5ts
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2507.11818">
