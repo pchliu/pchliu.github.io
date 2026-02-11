@@ -26,7 +26,7 @@ I am the lead organizer of the workshop series of [integrating Generative and Ex
     <img src="/images/40.jpg" alt="Merocynanine" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Merocyanine-linked Zwitter-ionic Covalent Organic Frameworks</span>](https://doi.org/10.26434/chemrxiv-2025-k0r7h)** \
-Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, and Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, __accepted__. DOI: 10.26434/chemrxiv-2025-k0r7h
+Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, and Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _accepted_. DOI: 10.26434/chemrxiv-2025-k0r7h
 <div style="margin-bottom: 35px"></div>
 
 ## 2025
@@ -41,7 +41,7 @@ Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, K
     <img src="/images/38.jpg" alt="BatteryBO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Navigating Ternary Doping in Li-ion Cathodes with Closed-loop Multi-objective Bayesian Optimization</span>](https://doi.org/10.26434/chemrxiv-2025-9f5ts)** \
-Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _Adv. Mater._, **2026**, __accepted__. DOI: 10.26434/chemrxiv-2025-9f5ts
+Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _Adv. Mater._, **2026**, _accepted_. DOI: 10.26434/chemrxiv-2025-9f5ts
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2507.11818">
