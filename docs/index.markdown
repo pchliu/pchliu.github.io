@@ -16,17 +16,17 @@ permalink: /
 <br>
 My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. From a chemistry perspective, I am broadly interested in electronically- or catalytically-functional systems. On the machine learning side, I am interested in global vs local search using generative modelling and active learning. Feel free to reach out to me at [chl@caltech.edu](mailto:chl@caltech.edu). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
-I am the lead organizer of the workshop series of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR](https://iclr.cc/). GEM at ICLR'26 will be held in Rio de Janeiro, Please consider submitting a paper and/or reviewing for the workshop. [GEM at ICLR'25](http://gembio.ai/2025) was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna. 
+I am the lead organizer of the workshop series of [integrating Generative and Experimental platforms for bioMolecular design (**GEM**)](http://gembio.ai/) at [ICLR](https://iclr.cc/). GEM at ICLR'26 will be held in Rio de Janeiro, and we're running a [protein design competition](https://www.gembio.ai/gemadaptyv2026). [GEM at ICLR'25](http://gembio.ai/2025) was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna. 
 <br>  
 
 # Publications 
 †: equal contribution; \*: corresponding author
 ## 2026
-<a href="https://doi.org/10.26434/chemrxiv-2025-k0r7h">
+<a href="http://doi.org/10.1021/jacs.5c20548">
     <img src="/images/40.jpg" alt="Merocynanine" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black">Merocyanine-linked Zwitter-ionic Covalent Organic Frameworks</span>](https://doi.org/10.26434/chemrxiv-2025-k0r7h)** \
-Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, and Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _accepted_. DOI: 10.26434/chemrxiv-2025-k0r7h
+- **[<span style="color:black">Merocyanine-linked Zwitter-ionic Covalent Organic Frameworks</span>](http://doi.org/10.1021/jacs.5c20548)** \
+Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, and Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _in press_. DOI: 10.1021/jacs.5c20548
 <div style="margin-bottom: 35px"></div>
 
 ## 2025
@@ -37,11 +37,11 @@ Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yu
 Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong,  **Cheng-Hao Liu\***, _ICLR_, **2026**. 
 <div style="margin-bottom: 35px"></div>
 
-<a href="https://doi.org/10.26434/chemrxiv-2025-9f5ts">
+<a href="http://doi.org/10.1002/adma.202519790">
     <img src="/images/38.jpg" alt="BatteryBO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Navigating Ternary Doping in Li-ion Cathodes with Closed-loop Multi-objective Bayesian Optimization</span>](https://doi.org/10.26434/chemrxiv-2025-9f5ts)** \
-Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _Adv. Mater._, **2026**, _accepted_. DOI: 10.26434/chemrxiv-2025-9f5ts
+Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _Adv. Mater._, **2026**, e19790. DOI: 10.1002/adma.202519790
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2507.11818">
