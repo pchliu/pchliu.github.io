@@ -26,14 +26,14 @@ I am the lead organizer of the workshop series of [integrating Generative and Ex
     <img src="/images/41.jpeg" alt="DISCO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">General Multimodal Protein Design Enables DNA-Encoding of Chemistry</span>](https://doi.org/10.48550/arXiv.2604.05181)** \
-Jarrid Rector-Brooks†, Théophile Lambert†, Marta Skreta†, Daniel Roth†, Yueming Long, Zi-Qi Li, Xi Zhang, Miruna Cretu, Francesca-Zhoufan Li, Tanvi Ganapathy, Emily Jin, Avishek Joey Bose, Jason Yang, Kirill Neklyudov, Yoshua Bengio, Alexander Tong, Frances H. Arnold, **Cheng-Hao Liu†\***, _arXiv_, **2026**. 
+Jarrid Rector-Brooks†\*, Théophile Lambert†, Marta Skreta†, Daniel Roth†, Yueming Long, Zi-Qi Li, Xi Zhang, Miruna Cretu, Francesca-Zhoufan Li, Tanvi Ganapathy, Emily Jin, Avishek Joey Bose, Jason Yang, Kirill Neklyudov, Yoshua Bengio, Alexander Tong, Frances H. Arnold\*, **Cheng-Hao Liu†\***, _arXiv_, **2026**. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="http://doi.org/10.1021/jacs.5c20548">
     <img src="/images/40.jpg" alt="Merocynanine" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Merocyanine-linked Zwitter-ionic Covalent Organic Frameworks</span>](http://doi.org/10.1021/jacs.5c20548)** \
-Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _in press_. DOI: 10.1021/jacs.5c20548
+Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _148_, 9640. DOI: 10.1021/jacs.5c20548
 <div style="margin-bottom: 35px"></div>
 
 ## 2025
@@ -47,8 +47,8 @@ Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, K
 <a href="http://doi.org/10.1002/adma.202519790">
     <img src="/images/38.jpg" alt="BatteryBO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
-- **[<span style="color:black">Navigating Ternary Doping in Li-ion Cathodes with Closed-loop Multi-objective Bayesian Optimization</span>](https://doi.org/10.26434/chemrxiv-2025-9f5ts)** \
-Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _Adv. Mater._, **2026**, e19790. DOI: 10.1002/adma.202519790
+- **[<span style="color:black">Navigating Ternary Doping in Li-ion Cathodes with Closed-loop Multi-objective Bayesian Optimization</span>](http://doi.org/10.1002/adma.202519790)** \
+Nooshin Zeinali Galabi†, **Cheng-Hao Liu**†\*, Moksh Jain, Marc Kamel, Shipeng Jia, Yoshua Bengio, Eric McCalla\*, _Adv. Mater._, **2026**, _38_, e19790. DOI: 10.1002/adma.202519790
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2507.11818">
@@ -62,7 +62,7 @@ Andrei Rekesh\*, Miruna Cretu, Dmytro Shevchuk, Vignesh Ram Somnath, Pietro Lio,
     <img src="/images/36.jpg" alt="Iso-Tang-COF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Structural Control of Band Gap and Polaron Delocalization in 2D Azatriangulene Covalent Organic Frameworks</span>](https://doi.org/10.1021/jacs.5c10041)** \
-Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Gohari, **Cheng-Hao Liu**, Zhenzhe Zhang, Rustam Z. Khaliullin, Dmytro F. Perepichka\*, _J. Am. Chem. Soc._. **2025**, 147, 40, 36320. DOI: 10.1021/jacs.5c10041
+Chang Wan Kang, Ehsan Hamzehpoor, Pegah Ghamari, Yuze Tao, Mohammad Hossein Gohari, **Cheng-Hao Liu**, Zhenzhe Zhang, Rustam Z. Khaliullin, Dmytro F. Perepichka\*, _J. Am. Chem. Soc._. **2025**, 147, 36320. DOI: 10.1021/jacs.5c10041
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://arxiv.org/abs/2502.14842">
@@ -83,7 +83,7 @@ Francesca-Zhoufan Li, Lukas Alexander Radtke, Kadina E Johnston, **Cheng-Hao Liu
     <img src="/images/33.jpg" alt="Bilayer_COF" style="display: block; margin-left: auto; margin-right: auto; width: 40%!important;" /> 
 </a>
 - **[<span style="color:black">\[Invited News and Views\] Bilayer Covalent Organic Frameworks Take a Twist</span>](https://doi.org/10.1038/s41557-025-01782-3)** \
-**Cheng-Hao Liu**\*, Dmytro F. Perepichka\*, _Nat. Chem._, **2025**. _Not peer-reviewed_. DOI: 10.1038/s41557-025-01782-3
+**Cheng-Hao Liu**\*, Dmytro F. Perepichka\*, _Nat. Chem._, **2025**, _17_, 417. _Not peer-reviewed_. DOI: 10.1038/s41557-025-01782-3
 <div style="margin-bottom: 35px"></div>
 
 ## 2024
