@@ -22,11 +22,18 @@ I am the lead organizer of the workshop series of [integrating Generative and Ex
 # Publications 
 †: equal contribution; \*: corresponding author
 ## 2026
+<a href="https://doi.org/10.48550/arXiv.2604.05181">
+    <img src="/images/41.jpeg" alt="DISCO" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
+</a>
+- **[<span style="color:black">General Multimodal Protein Design Enables DNA-Encoding of Chemistry</span>](https://doi.org/10.48550/arXiv.2604.05181)** \
+Jarrid Rector-Brooks†, Théophile Lambert†, Marta Skreta†, Daniel Roth†, Yueming Long, Zi-Qi Li, Xi Zhang, Miruna Cretu, Francesca-Zhoufan Li, Tanvi Ganapathy, Emily Jin, Avishek Joey Bose, Jason Yang, Kirill Neklyudov, Yoshua Bengio, Alexander Tong, Frances H. Arnold, **Cheng-Hao Liu†\***, _arXiv_, **2026**. 
+<div style="margin-bottom: 35px"></div>
+
 <a href="http://doi.org/10.1021/jacs.5c20548">
     <img src="/images/40.jpg" alt="Merocynanine" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Merocyanine-linked Zwitter-ionic Covalent Organic Frameworks</span>](http://doi.org/10.1021/jacs.5c20548)** \
-Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, and Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _in press_. DOI: 10.1021/jacs.5c20548
+Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yuxuan Che, Mohammad Gohari, Cory Ruchlin, Pierre-Luc, Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _in press_. DOI: 10.1021/jacs.5c20548
 <div style="margin-bottom: 35px"></div>
 
 ## 2025
@@ -34,7 +41,7 @@ Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Jungsong Xu, Pegah Ghamari, Yu
     <img src="/images/39.jpg" alt="OXtal" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">OXtal: an All-Atom Diffusion Model for Organic Crystal Structure Prediction</span>](https://doi.org/10.48550/arXiv.2512.06987)** \
-Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong,  **Cheng-Hao Liu\***, _ICLR_, **2026**. 
+Emily Jin†\*, Andrei Cristian Nica†, Mikhail Galkin, Jarrid Rector-Brooks, Kin Long Kelvin Lee, Santiago Miret, Frances H. Arnold, Michael Bronstein, Avishek Joey Bose, Alexander Tong, **Cheng-Hao Liu\***, _ICLR_, **2026**. 
 <div style="margin-bottom: 35px"></div>
 
 <a href="http://doi.org/10.1002/adma.202519790">
