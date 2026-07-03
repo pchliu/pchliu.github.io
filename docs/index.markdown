@@ -26,7 +26,7 @@ I am the lead organizer of the workshop series of [integrating Generative and Ex
     <img src="/images/42.jpg" alt="Radical review" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
 - **[<span style="color:black">Designing stable π-radicals </span>](https://pubs.rsc.org/en/content/articlelanding/2026/cs/d4cs01126k)** \
-Arthur Hoplin†, **CHeng-Hao Liu**†, Dmytro F. Perepichka, _Chem. Soc. Rev._, **2026**, in press. _Adapted from the introduction chapter of my Ph.D. thesis_. DOI: 10.1039/D4CS01126K
+Arthur Hoplin†, **Cheng-Hao Liu**†, Dmytro F. Perepichka, _Chem. Soc. Rev._, **2026**, in press. _Adapted from the introduction chapter of my Ph.D. thesis_. DOI: 10.1039/D4CS01126K
 <div style="margin-bottom: 35px"></div>
 
 <a href="https://doi.org/10.48550/arXiv.2604.05181">
