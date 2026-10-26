@@ -17,25 +17,14 @@ permalink: /
 My research is focused on understanding how uncharted physical properties emerge from molecular and supramolecular structures, and their design from the infinite chemical space. From a chemistry perspective, I am broadly interested in electronically- or catalytically-functional systems. On the machine learning side, I am interested in global vs local search using generative modelling and active learning. Feel free to reach out to me at [chl@caltech.edu](mailto:chl@caltech.edu). My Google Scholar is [here](https://scholar.google.com/citations?hl=en&user=iVJGx0cAAAAJ).
 
 I am the lead organizer of the workshop series on [Generative and Experimental Perspectives for Biomolecular Design (**GEM**)](https://www.gembio.ai/) at [ICLR](https://iclr.cc/) and [NeurIPS](https://neurips.cc/). [GEM at NeurIPS'26](https://www.gembio.ai/) will be held in Atlanta on December 13, 2026. [GEM at ICLR'26](https://www.gembio.ai/2026-iclr) was held in Rio de Janeiro together with a [protein design competition](https://www.gembio.ai/gemadaptyv2026), [GEM at ICLR'25](https://www.gembio.ai/2025) was held in Singapore, and [GEM at ICLR'24](https://www.gembio.ai/2024) was held in Vienna.
+
+New: I've released [OXtalign](https://github.com/OXtal/oxtalign/), an open-source method to quickly calculate molecular crystal structure similarity, feel free to try it out!
+
 <br>  
 
 # Publications 
 †: equal contribution; \*: corresponding author
 ## 2026
-<a href="https://arxiv.org/abs/2606.08802">
-    <img src="/images/45.png" alt="ActFlow" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" />
-</a>
-- **[<span style="color:black">Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules</span>](https://arxiv.org/abs/2606.08802)** \
-Riccardo De Santi\*, Bruce Lee, Cristian Perez Jensen, Kimon Protopapas, Sophia Tang, **Cheng-Hao Liu**, Pranam Chatterjee, Yisong Yue, Andreas Krause\*, _NeurIPS_, **2026**. Also at _ICML SPIGM Workshop_, **2026**.
-<div style="margin-bottom: 35px"></div>
-
-<a href="https://arxiv.org/abs/2606.08802">
-    <img src="/images/44.jpeg" alt="TTN-COF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" />
-</a>
-- **[<span style="color:black">Highly Crystalline Semiconducting Tetrathienonaphthalene-Based Covalent Organic Frameworks with Oblique Lattice</span>](https://doi.org/10.1021/acs.chemmater.6c00918)** \
-Yuxuan Che†, Ting Yu†, Zhechang He†, **Cheng-Hao Liu**, Pegah Ghamari, Cory Ruchlin, Dmytro F. Perepichka\*, _Chem. Mater._, **2026**, _38_, 7790. DOI: 10.1021/acs.chemmater.6c00918
-<div style="margin-bottom: 35px"></div>
-
 <a href="https://pubs.rsc.org/en/content/articlelanding/2026/cs/d4cs01126k">
     <img src="/images/42.jpg" alt="Radical review" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" /> 
 </a>
@@ -55,6 +44,27 @@ Jarrid Rector-Brooks†\*, Théophile Lambert†, Marta Skreta†, Daniel Roth�
 </a>
 - **[<span style="color:black">Merocyanine-Linked Zwitterionic Covalent Organic Frameworks</span>](http://doi.org/10.1021/jacs.5c20548)** \
 Zhechang He†, **Cheng-Hao Liu**†, Ting Yu†, Junsong Xu, Pierre-Luc Thériault, Mohammad Hossein Gohari, Cory Ruchlin, Yuxuan Che, Hatem M. Titi, Pegah Ghamari, Stéphane Kéna-Cohen, Dmytro F. Perepichka\*, _J. Am. Chem. Soc._, **2026**, _148_, 9640. DOI: 10.1021/jacs.5c20548
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://arxiv.org/abs/2606.08802">
+    <img src="/images/45.png" alt="ActFlow" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" />
+</a>
+- **[<span style="color:black">Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules</span>](https://arxiv.org/abs/2606.08802)** \
+Riccardo De Santi\*, Bruce Lee, Cristian Perez Jensen, Kimon Protopapas, Sophia Tang, **Cheng-Hao Liu**, Pranam Chatterjee, Yisong Yue, Andreas Krause\*, _NeurIPS_, **2026**. Also at _ICML SPIGM Workshop_, **2026**.
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://doi.org/10.1021/acs.chemmater.6c00918">
+    <img src="/images/44.jpeg" alt="TTN-COF" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" />
+</a>
+- **[<span style="color:black">Highly Crystalline Semiconducting Tetrathienonaphthalene-Based Covalent Organic Frameworks with Oblique Lattice</span>](https://doi.org/10.1021/acs.chemmater.6c00918)** \
+Yuxuan Che†, Ting Yu†, Zhechang He†, **Cheng-Hao Liu**, Pegah Ghamari, Cory Ruchlin, Dmytro F. Perepichka\*, _Chem. Mater._, **2026**, _38_, 7790. DOI: 10.1021/acs.chemmater.6c00918
+<div style="margin-bottom: 35px"></div>
+
+<a href="https://doi.org/10.26434/chemrxiv.15004514/v1">
+    <img src="/images/43.jpeg" alt="Sodium-battery-decomposition" style="display: block; margin-left: auto; margin-right: auto; width: 60%!important;" />
+</a>
+- **[<span style="color:black">Composition-Driven Degradation Pathways in Layered Sodium Cathodes</span>](https://doi.org/10.26434/chemrxiv.15004514/v1)** \
+Shipeng Jia\*, Ethan Abraham, Hanglong Wu, **Cheng-Hao Liu**, Seok Hee Han, Marzieh Abdolhosseini, Nooshin Zeinali Galabi, Yixuan Li, Willem Vanmoerkerke, Hugh Barrett Smith, Yaoshen Niu, Corson Chao, Haihui Lan, Ziyue Jiang, Ning Chen, Iradwikanari Waluyo, Adrian Hunt, Jun Sub Kim, Juhyun Song, Martin Z. Bazant, Troy Van Voorhis, Eric McCalla\*, Iwnetim I. Abate\*, _ChemRxiv_, **2026**. 
 <div style="margin-bottom: 35px"></div>
 
 ## 2025
